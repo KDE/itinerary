@@ -276,7 +276,7 @@ QString ReservationManager::addReservation(const QVariant &res, const QString &r
                 const auto batchedRes = reservation(batchedId);
                 if (MergeUtil::isSame(res, batchedRes)) {
                     // this is actually an update of a batched reservation
-                    const auto newRes = MergeUtil::merge(otherRes, res);
+                    const auto newRes = MergeUtil::merge(batchedRes, res);
                     const auto id = batchedId;
                     updateReservation(id, newRes);
                     return id;
@@ -709,7 +709,7 @@ QList<QString> ReservationManager::applyPartialUpdate(const QVariant &res)
                 const auto batchedRes = reservation(batchedId);
                 if (MergeUtil::isSame(res, batchedRes)) {
                     // this is actually an update of a batched reservation
-                    changes.push_back({batchedId, MergeUtil::merge(otherRes, res)});
+                    changes.push_back({batchedId, MergeUtil::merge(batchedRes, res)});
                     break;
                 }
             }
