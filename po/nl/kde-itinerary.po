@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: itinerary\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:10+0000\n"
-"PO-Revision-Date: 2026-11-08 16:20+0100\n"
+"PO-Revision-Date: 2026-11-28 14:42+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -1375,12 +1375,10 @@ msgid "Arrival time"
 msgstr "Aankomsttijd"
 
 #: app/FormPlaceDelegate.qml:45
-#, fuzzy, kde-kuit-format
-#| msgctxt "altitude in meter"
-#| msgid "%1m"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr "%1m"
+msgstr "%1"
 
 #: app/FormPlaceDelegate.qml:65
 #, kde-format
@@ -1858,7 +1856,7 @@ msgstr "%1/%2"
 #, kde-format
 msgctxt "date and time of a hotel stay"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: app/HotelDelegate.qml:70
 #, kde-format
@@ -1866,18 +1864,17 @@ msgid "Check-out %1"
 msgstr "%1 uitchecken"
 
 #: app/HotelDelegate.qml:78 app/HotelDelegate.qml:79
-#, fuzzy, kde-format
-#| msgid "Light"
+#, kde-format
 msgid "%1 night"
 msgid_plural "%1 nights"
-msgstr[0] "Licht"
-msgstr[1] "Licht"
+msgstr[0] "%1 nacht"
+msgstr[1] "%1 nachten"
 
 #: app/HotelDelegate.qml:78
 #, kde-format
 msgctxt "location and duration of a stay"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: app/HotelDelegate.qml:97 app/HotelEditor.qml:100
 #, kde-format

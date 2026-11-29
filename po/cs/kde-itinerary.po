@@ -1862,7 +1862,7 @@ msgstr "%1/%2"
 #, kde-format
 msgctxt "date and time of a hotel stay"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: app/HotelDelegate.qml:70
 #, kde-format
@@ -1870,19 +1870,18 @@ msgid "Check-out %1"
 msgstr "Odhlášení %1"
 
 #: app/HotelDelegate.qml:78 app/HotelDelegate.qml:79
-#, fuzzy, kde-format
-#| msgid "Light"
+#, kde-format
 msgid "%1 night"
 msgid_plural "%1 nights"
-msgstr[0] "Lehce"
-msgstr[1] "Lehce"
-msgstr[2] "Lehce"
+msgstr[0] "%1 noc"
+msgstr[1] "%1 noci"
+msgstr[2] "%1 nocí"
 
 #: app/HotelDelegate.qml:78
 #, kde-format
 msgctxt "location and duration of a stay"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: app/HotelDelegate.qml:97 app/HotelEditor.qml:100
 #, kde-format
