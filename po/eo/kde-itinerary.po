@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: itinerary\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:10+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2025-03-15 10:38+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -4144,58 +4144,58 @@ msgstr "Mi kontribuas al OpenStreetMap"
 msgid "Enables OSM editing options."
 msgstr "Ebligas OSM-redaktajn opciojn."
 
-#: app/statisticsmodel.cpp:102
+#: app/statisticsmodel.cpp:103
 #, kde-format
 msgid "Trips"
 msgstr "Vojaĝoj"
 
-#: app/statisticsmodel.cpp:107 app/statisticsmodel.cpp:140
-#: app/statisticsmodel.cpp:155 app/statisticsmodel.cpp:170
-#: app/statisticsmodel.cpp:185 app/statisticsmodel.cpp:200
+#: app/statisticsmodel.cpp:108 app/statisticsmodel.cpp:141
+#: app/statisticsmodel.cpp:156 app/statisticsmodel.cpp:171
+#: app/statisticsmodel.cpp:186 app/statisticsmodel.cpp:201
 #: app/TripGroupPage.qml:624
 #, kde-format
 msgid "Distance"
 msgstr "Distanco"
 
-#: app/statisticsmodel.cpp:112
+#: app/statisticsmodel.cpp:113
 #, kde-format
 msgid "Hotel nights"
 msgstr "Hotelnoktoj"
 
-#: app/statisticsmodel.cpp:117 app/statisticsmodel.cpp:145
-#: app/statisticsmodel.cpp:160 app/statisticsmodel.cpp:175
-#: app/statisticsmodel.cpp:190 app/statisticsmodel.cpp:205
+#: app/statisticsmodel.cpp:118 app/statisticsmodel.cpp:146
+#: app/statisticsmodel.cpp:161 app/statisticsmodel.cpp:176
+#: app/statisticsmodel.cpp:191 app/statisticsmodel.cpp:206
 #: app/TripGroupPage.qml:630
 #, kde-format
 msgid "CO₂"
 msgstr "CO₂"
 
-#: app/statisticsmodel.cpp:130
+#: app/statisticsmodel.cpp:131
 #, kde-format
 msgid "Visited countries"
 msgstr "Vizititaj landoj"
 
-#: app/statisticsmodel.cpp:135
+#: app/statisticsmodel.cpp:136
 #, kde-format
 msgid "Flights"
 msgstr "Flugoj"
 
-#: app/statisticsmodel.cpp:150
+#: app/statisticsmodel.cpp:151
 #, kde-format
 msgid "Train rides"
 msgstr "Trajnveturoj"
 
-#: app/statisticsmodel.cpp:165
+#: app/statisticsmodel.cpp:166
 #, kde-format
 msgid "Bus rides"
 msgstr "Veturadoj en buso"
 
-#: app/statisticsmodel.cpp:180
+#: app/statisticsmodel.cpp:181
 #, kde-format
 msgid "Car rides"
 msgstr "Aŭtoveturoj"
 
-#: app/statisticsmodel.cpp:195
+#: app/statisticsmodel.cpp:196
 #, kde-format
 msgid "Boat trips"
 msgstr "Ŝipaj ekskursoj"

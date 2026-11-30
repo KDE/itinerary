@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: itinerary\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:10+0000\n"
-"PO-Revision-Date: 2026-11-08 08:33+0100\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
+"PO-Revision-Date: 2026-11-29 07:39+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -1372,12 +1372,10 @@ msgid "Arrival time"
 msgstr "ჩამოფრენის დრო"
 
 #: app/FormPlaceDelegate.qml:45
-#, fuzzy, kde-kuit-format
-#| msgctxt "altitude in meter"
-#| msgid "%1m"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr "%1მ"
+msgstr "%1"
 
 #: app/FormPlaceDelegate.qml:65
 #, kde-format
@@ -1855,7 +1853,7 @@ msgstr "%1/%2"
 #, kde-format
 msgctxt "date and time of a hotel stay"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: app/HotelDelegate.qml:70
 #, kde-format
@@ -1863,18 +1861,17 @@ msgid "Check-out %1"
 msgstr "ჩეკაუტი: %1"
 
 #: app/HotelDelegate.qml:78 app/HotelDelegate.qml:79
-#, fuzzy, kde-format
-#| msgid "Light"
+#, kde-format
 msgid "%1 night"
 msgid_plural "%1 nights"
-msgstr[0] "ღია"
-msgstr[1] "ღია"
+msgstr[0] "%1 ღამე"
+msgstr[1] "%1 ღამე"
 
 #: app/HotelDelegate.qml:78
 #, kde-format
 msgctxt "location and duration of a stay"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: app/HotelDelegate.qml:97 app/HotelEditor.qml:100
 #, kde-format
@@ -4049,58 +4046,58 @@ msgstr "მე შემაქვს წვლილი OpenStreetMap-ზე"
 msgid "Enables OSM editing options."
 msgstr "OSM-ის ჩასწორების პარამეტრების ჩართვა."
 
-#: app/statisticsmodel.cpp:102
+#: app/statisticsmodel.cpp:103
 #, kde-format
 msgid "Trips"
 msgstr "მოგზაურობები"
 
-#: app/statisticsmodel.cpp:107 app/statisticsmodel.cpp:140
-#: app/statisticsmodel.cpp:155 app/statisticsmodel.cpp:170
-#: app/statisticsmodel.cpp:185 app/statisticsmodel.cpp:200
+#: app/statisticsmodel.cpp:108 app/statisticsmodel.cpp:141
+#: app/statisticsmodel.cpp:156 app/statisticsmodel.cpp:171
+#: app/statisticsmodel.cpp:186 app/statisticsmodel.cpp:201
 #: app/TripGroupPage.qml:624
 #, kde-format
 msgid "Distance"
 msgstr "მანძილი"
 
-#: app/statisticsmodel.cpp:112
+#: app/statisticsmodel.cpp:113
 #, kde-format
 msgid "Hotel nights"
 msgstr "სასტუმროს ღამეები"
 
-#: app/statisticsmodel.cpp:117 app/statisticsmodel.cpp:145
-#: app/statisticsmodel.cpp:160 app/statisticsmodel.cpp:175
-#: app/statisticsmodel.cpp:190 app/statisticsmodel.cpp:205
+#: app/statisticsmodel.cpp:118 app/statisticsmodel.cpp:146
+#: app/statisticsmodel.cpp:161 app/statisticsmodel.cpp:176
+#: app/statisticsmodel.cpp:191 app/statisticsmodel.cpp:206
 #: app/TripGroupPage.qml:630
 #, kde-format
 msgid "CO₂"
 msgstr "CO₂"
 
-#: app/statisticsmodel.cpp:130
+#: app/statisticsmodel.cpp:131
 #, kde-format
 msgid "Visited countries"
 msgstr "ნანახი ქვეყნები"
 
-#: app/statisticsmodel.cpp:135
+#: app/statisticsmodel.cpp:136
 #, kde-format
 msgid "Flights"
 msgstr "ფრენები"
 
-#: app/statisticsmodel.cpp:150
+#: app/statisticsmodel.cpp:151
 #, kde-format
 msgid "Train rides"
 msgstr "მატარებლით მოგზაურობა"
 
-#: app/statisticsmodel.cpp:165
+#: app/statisticsmodel.cpp:166
 #, kde-format
 msgid "Bus rides"
 msgstr "ავტობუსით მოგზაურობა"
 
-#: app/statisticsmodel.cpp:180
+#: app/statisticsmodel.cpp:181
 #, kde-format
 msgid "Car rides"
 msgstr "მანქანით მოგზაურობა"
 
-#: app/statisticsmodel.cpp:195
+#: app/statisticsmodel.cpp:196
 #, kde-format
 msgid "Boat trips"
 msgstr "ნავით მოგზაურობა"
