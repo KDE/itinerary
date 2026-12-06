@@ -959,8 +959,32 @@
       <description>
         <ul>
           <li>Improved location search, selecting a country to search in is no longer required.</li>
+          <li xml:lang="ca">S'ha millorat la cerca de la ubicació, ja no es requereix seleccionar un país on cercar.</li>
+          <li xml:lang="cs">Vylepšené vyhledávání podle lokality – již není nutné vybírat zemi, ve které se má vyhledávání provádět.</li>
+          <li xml:lang="nl">Verbeterde locatiezoekfunctie; het selecteren van een land om in te zoeken is niet langer vereist.</li>
+          <li xml:lang="pt-BR">Busca por local aprimorada; não é mais necessário selecionar um país para realizar a busca.</li>
+          <li xml:lang="ru">Улучшен поиск местоположений: выбирать страну для поиска больше не требуется.</li>
+          <li xml:lang="sl">Izboljšano iskanje lokacije; izbira države, v kateri želite iskati, ni več potrebna.</li>
+          <li xml:lang="sv">Förbättrad platssökning, det krävs inte längre att man väljer ett land att söka.</li>
+          <li xml:lang="uk">Удосконалено пошук місць, вибір країни для пошуку більше не потрібен.</li>
           <li>Warn on unreachable transfers.</li>
+          <li xml:lang="ca">Avisa dels transbordaments inassolibles.</li>
+          <li xml:lang="cs">Upozornění na nedosažitelné přepravy.</li>
+          <li xml:lang="nl">Waarschuw bij onbereikbare overstappen.</li>
+          <li xml:lang="pt-BR">Emitir aviso sobre transferências inalcançáveis.</li>
+          <li xml:lang="ru">Предупреждения о недостижимых пересадках.</li>
+          <li xml:lang="sl">Opozori na nedosegljive transferje.</li>
+          <li xml:lang="sv">Varna för onåbara byten.</li>
+          <li xml:lang="uk">Попередження про недоступні пересадки.</li>
           <li>New or improved travel document extractors for Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB,  easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling and Wizz Air.</li>
+          <li xml:lang="ca">Extractors de documents de viatge nous o millorats per a Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling i Wizz Air.</li>
+          <li xml:lang="cs">Nové nebo vylepšené nástroje pro extrakci cestovních dokladů pro Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling a Wizz Air.</li>
+          <li xml:lang="nl">Nieuwe of verbeterde extractie-hulpmiddelen voor reisdocumenten voor Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling en Wizz Air.</li>
+          <li xml:lang="pt-BR">Extratores de documentos de viagem novos ou aprimorados para Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling e Wizz Air.</li>
+          <li xml:lang="ru">Новые или улучшенные модули извлечения данных из проездных документов для Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling и Wizz Air.</li>
+          <li xml:lang="sl">Novi ali izboljšani ekstraktorji potovalnih dokumentov za Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling in Wizz Air.</li>
+          <li xml:lang="sv">Ny eller förbättrad resedokumentextraktion för Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling och Wizz Air.</li>
+          <li xml:lang="uk">Нові або удосконалені засоби видобування даних з документів для Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling і Wizz Air.</li>
         </ul>
       </description>
     </release>
@@ -983,6 +1007,7 @@
           <li xml:lang="ru">Новые или улучшенные модули извлечения данных из проездных документов для Deutsche Bahn, easyTable, Finnair, LTG Link и Lufthansa.</li>
           <li xml:lang="sk">Nové alebo vylepšené extraktory cestovných dokladov pre Deutsche Bahn, easyTable, Finnair, LTG Link a Lufthansu.</li>
           <li xml:lang="sl">Novi ali izboljšani izvlečki potovalnih dokumentov za Deutsche Bahn, easyTable, Finnair, LTG Link in Lufthanso.</li>
+          <li xml:lang="sv">Ny eller förbättrad resedokumentextraktion för Deutsche Bahn, easyTable, Finnair, LTG Link och Lufthansa.</li>
           <li xml:lang="tr">Yeni veya iyileştirilmiş belge çıkarıcıları: Deutsche Bahn, easyTable, Finnair, LTG Link ve Lufthansa.</li>
           <li xml:lang="uk">Нові або удосконалені засоби видобування даних з документів для Deutsche Bahn, easyTable, Finnair, LTG Link і Lufthansa.</li>
           <li>Fix public transport data access for MVV.</li>
@@ -1000,6 +1025,7 @@
           <li xml:lang="ru">Исправлен доступ к данным общественного транспорта для MVV.</li>
           <li xml:lang="sk">Oprava prístupu k údajom verejnej dopravy pre MVV.</li>
           <li xml:lang="sl">Popravljen je dostop do podatkov o MVV.</li>
+          <li xml:lang="sv">Rätta åtkomst av kollektivtrafikdata för MVV.</li>
           <li xml:lang="tr">MVV için toplu taşıma veri erişimi sorunu düzeltildi.</li>
           <li xml:lang="uk">Виправлено доступ до даних громадського транспорту для MVV.</li>
           <li>Fix opening external maps while the indoor map is still loading.</li>
@@ -1017,6 +1043,7 @@
           <li xml:lang="ru">Исправлено открытие внешних карт во время загрузки карты помещения.</li>
           <li xml:lang="sk">Oprava otvárania externých máp, kým sa ešte načítava vnútorná mapa.</li>
           <li xml:lang="sl">Popravljeno odpiranje zunanjih zemljevidov medtem ko se notranji zemljevid še nalaga.</li>
+          <li xml:lang="sv">Rätta öppna externa kartor medan inomhuskartan fortfarade läses in.</li>
           <li xml:lang="tr">Mekân içi harita hâlen yüklenirken dış haritaları açma düzeltildi.</li>
           <li xml:lang="uk">Виправлено відкриття зовнішніх карт під час завантаження внутрішніх карт.</li>
         </ul>
