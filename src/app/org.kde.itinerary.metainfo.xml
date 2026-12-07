@@ -961,6 +961,7 @@
           <li>Improved location search, selecting a country to search in is no longer required.</li>
           <li xml:lang="ca">S'ha millorat la cerca de la ubicació, ja no es requereix seleccionar un país on cercar.</li>
           <li xml:lang="cs">Vylepšené vyhledávání podle lokality – již není nutné vybírat zemi, ve které se má vyhledávání provádět.</li>
+          <li xml:lang="es">Se ha mejorado la búsqueda de ubicaciones: ya no es necesario seleccionar un país para realizar la búsqueda.</li>
           <li xml:lang="ka">საზოგადოებრივი ტრანსპორტის ძებნისთვის ადგილმდებარეობის ძებნის გაუმჯობესება.</li>
           <li xml:lang="nl">Verbeterde locatiezoekfunctie; het selecteren van een land om in te zoeken is niet langer vereist.</li>
           <li xml:lang="pt-BR">Busca por local aprimorada; não é mais necessário selecionar um país para realizar a busca.</li>
@@ -971,6 +972,7 @@
           <li>Warn on unreachable transfers.</li>
           <li xml:lang="ca">Avisa dels transbordaments inassolibles.</li>
           <li xml:lang="cs">Upozornění na nedosažitelné přepravy.</li>
+          <li xml:lang="es">Avisar sobre transferencias inalcanzables.</li>
           <li xml:lang="ka">გაფრთხილება მიუწვდომელ გადაჯდომებზე.</li>
           <li xml:lang="nl">Waarschuw bij onbereikbare overstappen.</li>
           <li xml:lang="pt-BR">Emitir aviso sobre transferências inalcançáveis.</li>
@@ -981,6 +983,7 @@
           <li>New or improved travel document extractors for Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB,  easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling and Wizz Air.</li>
           <li xml:lang="ca">Extractors de documents de viatge nous o millorats per a Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling i Wizz Air.</li>
           <li xml:lang="cs">Nové nebo vylepšené nástroje pro extrakci cestovních dokladů pro Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling a Wizz Air.</li>
+          <li xml:lang="es">Extractores de documentos de viaje nuevos o mejorados para Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling y Wizz Air.</li>
           <li xml:lang="ka">ახალი ან გაუმჯობესებული სამოგზაურო დოკუმენტების ექსტრაქტორები Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling და Wizz Air-ისთვის.</li>
           <li xml:lang="nl">Nieuwe of verbeterde extractie-hulpmiddelen voor reisdocumenten voor Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling en Wizz Air.</li>
           <li xml:lang="pt-BR">Extratores de documentos de viagem novos ou aprimorados para Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling e Wizz Air.</li>
@@ -1000,6 +1003,7 @@
           <li xml:lang="ca-valencia">Extractors nous o millorats de documents de viatge per a Deutsche Bahn, easyTable, Finnair, LTG Link i Lufthansa.</li>
           <li xml:lang="cs">Nové nebo vylepšené nástroje pro extrakci údajů z cestovních dokladů pro společnosti Deutsche Bahn, easyTable, Finnair, LTG Link a Lufthansa.</li>
           <li xml:lang="es">Extractores de documentos de viaje nuevos o mejorados para Deutsche Bahn, easyTable, Finnair, LTG Link y Lufthansa.</li>
+          <li xml:lang="fi">Uusi tai parannettu matka-asiakirjapurku Deutsche Bahnille, easyTablelle, Finnairille, LTG Linkille ja Lufthansalle.</li>
           <li xml:lang="fr">Nouveaux extracteurs ou amélioration d'extracteurs de documents de voyage pour Deutsche Bahn, easyTable, Finnair, LTG Link et Lufthansa.</li>
           <li xml:lang="he">מחלצי מסמכי נסיעות חדשים או משופרים עבור Deutsche Bahn,‏ easyTable, Finnair,‏ LTG Link ו־Lufthansa.</li>
           <li xml:lang="it">Estrattori di documenti di viaggio nuovi o migliorati per Deutsche Bahn, easyTable, Finnair, LTG Link e Lufthansa.</li>
@@ -1017,6 +1021,7 @@
           <li xml:lang="ca-valencia">Corregix l'accés a les dades de transport públic per a MVV.</li>
           <li xml:lang="cs">Opraven přístup k údajům o veřejné dopravě pro MVV.</li>
           <li xml:lang="es">Se ha corregido el acceso a datos de transporte público para MVV.</li>
+          <li xml:lang="fi">Korjattu joukkoliikennetiedon haku MVV:lle.</li>
           <li xml:lang="fr">Correction de l'accès aux données des transports publics pour MW.</li>
           <li xml:lang="he">תוקנה גישה לנתוני תחבורה של MVV.</li>
           <li xml:lang="it">Corregge l'accesso ai dati del trasporto pubblico per MVV.</li>
@@ -1034,6 +1039,7 @@
           <li xml:lang="ca-valencia">Corregix l'obertura de mapes externs mentre encara es carrega el mapa d'interior.</li>
           <li xml:lang="cs">Opravena chyba, kdy se otevíraly externí mapy, zatímco se ještě načítala mapa interiéru.</li>
           <li xml:lang="es">Se ha corregido la apertura de mapas externos cuando el mapa de interior sigue cargándose.</li>
+          <li xml:lang="fi">Korjattu ulkoisten karttojen avaaminen sisäkartan yhä latautuessa.</li>
           <li xml:lang="fr">Correction de l'ouverture des cartes externes lorsque la carte intérieure est toujours en cours de chargement.</li>
           <li xml:lang="he">תוקנה פתיחת מפות חיצוניות תוך כדי שהמפה הפנימית עדיין נטענת.</li>
           <li xml:lang="it">Risolto il problema relativo all'apertura di mappe esterne mentre la mappa interna è ancora in fase di caricamento.</li>
@@ -1686,6 +1692,7 @@
           <li xml:lang="cs">Obnovení globální nabídky v mobilním režimu.</li>
           <li xml:lang="es">Restauración del cajón de menú global en modo móvil.</li>
           <li xml:lang="eu">Mugikor moduan menu orokorraren panela berrezarri da.</li>
+          <li xml:lang="fi">Palautettiin mobiilitilaan järjestelmänlaajuinen valikkolaatikko.</li>
           <li xml:lang="fr">Restaurer le tiroir du menu global sur périphériques mobiles.</li>
           <li xml:lang="he">שחזור מגירת תפריט מקיף במצב לניידים.</li>
           <li xml:lang="ia">Restabili le tiratorio del menu global in modo mobile.</li>
@@ -2553,6 +2560,7 @@
           <li xml:lang="cs">Opraveno rozdělení skupin cestujících při aktualizaci rezervací více jízdenek.</li>
           <li xml:lang="es">Se ha corregido el problema de que los grupos de viajes se dividen al actualizar reservas de billetes múltiples.</li>
           <li xml:lang="eu">Hainbat txarteleko erreserbak eguneratzean bidaia-taldeak zatitzea konpondu da.</li>
+          <li xml:lang="fi">Korjattu matkaryhmien jakautuminen päivitettäessä useamman lipun varauksia.</li>
           <li xml:lang="fr">Correction de la séparation des groupes de voyage lors de la mise à jour des réservations multi-billets.</li>
           <li xml:lang="he">תוקנה בעיה שקבוצות טיולים פוצלו בעת עדכון הזמנה רבת כרטיסים.</li>
           <li xml:lang="it">Risolto il problema con la suddivisione dei gruppi di viaggio durante l'aggiornamento delle prenotazioni di biglietti multipli.</li>
@@ -2747,6 +2755,7 @@
           <li xml:lang="cs">Oprava poškození dat, kdy živé aktualizace dat měnily typ rezervace.</li>
           <li xml:lang="es">Se ha corregido el deterioro de datos cuando las actualizaciones de datos en vivo cambiaban el tipo de reserva.</li>
           <li xml:lang="eu">Zuzeneko datuen eguneratze batek erreserba mota aldatuko lukeenean gertatzen zen datu-hondatzea konpondu da.</li>
+          <li xml:lang="fi">Korjattu tiedon vioittuminen elävän tietopäivityksen muuttaessa varaustyyppiä.</li>
           <li xml:lang="fr">Correction de la corruption des données lorsque les mises à jour des données en temps réel changeraient le type d'une réservation.</li>
           <li xml:lang="he">תוקן פגם בנתונים כשעדכוני נתונים בזמן אמת משנים את סוג ההזמנה.</li>
           <li xml:lang="it">Corregge il danneggiamento dei dati quando gli aggiornamenti dei dati in tempo reale cambiano il tipo di prenotazione.</li>
@@ -2854,6 +2863,7 @@
           <li xml:lang="cs">Opraveno importování průkazů nebo jiných věcí bez připojené skupiny výletů.</li>
           <li xml:lang="es">Se ha corregido la importación de pases y otras cosas sin un grupo de viaje adjunto.</li>
           <li xml:lang="eu">Bidaia-talderik erantsita ez duten txartelak edo bestelako elementuak inportatzea konpondu da.</li>
+          <li xml:lang="fi">Korjattu pääsylippujen ja muun tuonti ilman liitettyä matkaryhmää.</li>
           <li xml:lang="fr">Correction de l'importation des abonnements ou d'autres éléments sans groupe de voyage associé.</li>
           <li xml:lang="he">תוקן ייבוא אישורי מעבר או דברים אחרים שלא מוצרפת להם קבוצת טיול.</li>
           <li xml:lang="it">Risolto il problema con l'importazione di pass o altre cose senza un gruppo di viaggio allegato.</li>
@@ -2873,6 +2883,7 @@
           <li xml:lang="cs">Oprava mazání obecných průkazů pkpass.</li>
           <li xml:lang="es">Se ha corregido el borrado de pases pkpass genéricos.</li>
           <li xml:lang="eu">pkpass txartel generikoak ezabatzea konpondu da.</li>
+          <li xml:lang="fi">Korjattu yleisten pkpass-pääsylippujen poistaminen.</li>
           <li xml:lang="fr">Correction de la suppression des abonnements « pkpass » génériques.</li>
           <li xml:lang="he">תוקנה מחיקת אישורי מעבר pkpass כלליים.</li>
           <li xml:lang="it">Corretta l'eliminazione dei pass pkpass generici.</li>
@@ -2958,6 +2969,7 @@
           <li xml:lang="cs">Při použití nových tras přepsány názvy cílů místo sloučení.</li>
           <li xml:lang="es">Anular los nombres de destino en lugar de fusionarlos cuando se aplican nuevos recorridos.</li>
           <li xml:lang="eu">Bidaia berriak aplikatzean, helmugen izenak bateratu beharrean ordezkatu egiten dira.</li>
+          <li xml:lang="fi">Kohdenimet korvataan yhdistämisen sijaan otettessa käyttöön uusia matkoja.</li>
           <li xml:lang="fr">Remplacement plutôt que fusion des noms de destination lors de l'application de nouveaux trajets.</li>
           <li xml:lang="he">לדרוס במקום למזג שמות יעד בעת החלת מסעות חדשים.</li>
           <li xml:lang="it">Sostituisce invece di unire i nomi delle destinazioni quando applichi nuovi viaggi.</li>
@@ -4329,6 +4341,7 @@
           <li xml:lang="cs">Opraveno zobrazení průběhu na počáteční zastávce cesty v živém zobrazení stavu.</li>
           <li xml:lang="es">Se ha corregido la visualización del avance en la escala del viaje inicial en la vista de estado en vivo.</li>
           <li xml:lang="eu">Zuzeneko egoeraren ikuspegian, bidaiaren hasierako geralekuko aurrerapena bistaratzeko arazoak konpondu dira.</li>
+          <li xml:lang="fi">Korjattu matkan alkupysähdyksen etenemisnäyttö elävässä tilanäkykmässä.</li>
           <li xml:lang="fr">Correction de l'affichage de la progression lors de l'escale initiale d'un trajet dans la vue d'état en temps réel en direct.</li>
           <li xml:lang="he">תוקנה הצגת התקדמות בתחנת העצירה הראשונית במסע בתצוגת מצב בזמן אמת.</li>
           <li xml:lang="it">Correzione della visualizzazione dell'avanzamento nella tappa iniziale del viaggio nella visualizzazione dello stato in tempo reale.</li>
@@ -4474,6 +4487,7 @@
           <li xml:lang="cs">Zohlednit řazení vagónů a údaje o rezervaci míst k sezení, aby bylo možné zvýraznit místo odjezdu/příjezdu na nástupišti.</li>
           <li xml:lang="es">Se tienen en cuenta la distribución del coche y los datos de reserva de asientos para resaltar el punto de salida/llegada en un andén.</li>
           <li xml:lang="eu">Bagoien antolaera eta eserleku-erreserbaren datuak kontuan hartzen dira nasako irteera-/iritsiera-kokalekua nabarmentzeko.</li>
+          <li xml:lang="fi">Käytetään vaunuasettelu- ja paikkavaraustietoa korostamaan lähtö- tai saapumiskohta laiturilla.</li>
           <li xml:lang="fr">Veuillez prendre en compte la disposition des voitures et les données de réservation des sièges pour mettre en évidence le point de départ / d'arrivée sur un quai.</li>
           <li xml:lang="he">יש התייחסות לנתוני פריסת קרון והזמנת מקומות לצורך הדגשת נקודת היציאה/הגעה ברציף.</li>
           <li xml:lang="it">Considera la disposizione del pullman e i dati di prenotazione del posto per evidenziare il punto di partenza/arrivo su una piattaforma.</li>
