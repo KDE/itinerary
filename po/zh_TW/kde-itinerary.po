@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: itinerary\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:14+0000\n"
-"PO-Revision-Date: 2026-04-22 23:15+0900\n"
+"PO-Revision-Date: 2026-12-08 22:44+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.07.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -207,7 +207,7 @@ msgstr "渡輪"
 #, kde-format
 msgctxt "journey query search constraint, title"
 msgid "Ride sharing"
-msgstr ""
+msgstr "共乘"
 
 #: app/AlternativeJourneyPage.qml:123 app/DepartureQueryPage.qml:76
 #: app/JourneyFilterPage.qml:132
@@ -310,7 +310,7 @@ msgstr "檔案已成功儲存。"
 msgid ""
 "File was exported with a newer version of Itinerary. Some information might "
 "not be imported correctly."
-msgstr ""
+msgstr "檔案是新版《旅行計劃》所匯出的，因此某些資訊可能不會正確匯入。"
 
 #: app/applicationcontroller.cpp:678
 #, kde-format
@@ -489,11 +489,10 @@ msgstr "抵達時間"
 
 #: app/BoatPage.qml:188 app/BusPage.qml:269 app/FlightPage.qml:291
 #: app/JourneyQueryPage.qml:100 app/TrainPage.qml:334
-#, fuzzy, kde-format
-#| msgid "Booking"
+#, kde-format
 msgctxt "purchase a ticket"
 msgid "Book"
-msgstr "預訂"
+msgstr "購票"
 
 #: app/BoatPage.qml:194 app/BusPage.qml:275 app/FlightPage.qml:297
 #: app/TrainPage.qml:349
@@ -680,8 +679,7 @@ msgid "Arrival"
 msgstr "抵達"
 
 #: app/BusEditor.qml:244
-#, fuzzy, kde-format
-#| msgid "Arrival Time"
+#, kde-format
 msgctxt "bus arrival"
 msgid "Arrival Time"
 msgstr "抵達時間"
@@ -740,19 +738,18 @@ msgstr "選擇行事曆"
 #: app/CarRentalDelegate.qml:32
 #, kde-format
 msgid "Rental Car Drop-off"
-msgstr ""
+msgstr "租車下車"
 
 #: app/CarRentalDelegate.qml:33
 #, kde-format
 msgid "Rental Car Pick-up"
-msgstr ""
+msgstr "租車上車"
 
 #: app/CarRentalDelegate.qml:60
-#, fuzzy, kde-format
-#| msgid "Trip: %1"
+#, kde-format
 msgctxt "%1 is a date/time"
 msgid "Drop-off: %1"
-msgstr "旅行：%1"
+msgstr "下車：%1"
 
 #: app/CarRentalPage.qml:15 app/CarRentalPage.qml:22
 #, kde-format
@@ -762,7 +759,7 @@ msgstr "租車"
 #: app/CarRentalPage.qml:26
 #, kde-format
 msgid "Pick-up"
-msgstr ""
+msgstr "上車"
 
 #: app/CarRentalPage.qml:32 app/CarRentalPage.qml:58
 #, kde-format
@@ -778,7 +775,7 @@ msgstr "位置"
 #: app/CarRentalPage.qml:52
 #, kde-format
 msgid "Drop-off"
-msgstr ""
+msgstr "下車"
 
 #: app/CarRentalPage.qml:78 app/StopoverDetailsPage.qml:136
 #, kde-format
@@ -1567,8 +1564,7 @@ msgid "Test certificate of %1"
 msgstr "%1 的檢驗憑證"
 
 #: app/HealthCertificateBarcode.qml:38
-#, fuzzy, kde-format
-#| msgid "Recovery certificate of %1"
+#, kde-format
 msgctxt "%1 is a person name"
 msgid "Recovery certificate of %1"
 msgstr "%1 的復原憑證"
@@ -1626,7 +1622,7 @@ msgstr "檢驗已過期"
 #: app/HealthCertificateBarcode.qml:80
 #, kde-format
 msgid "Recovery certificate valid"
-msgstr "復原憑證有效"
+msgstr "康復憑證有效"
 
 #: app/healthcertificatemanager.cpp:145
 #, kde-format
@@ -1659,11 +1655,10 @@ msgid "Test for %1 – %2"
 msgstr "%1 的檢驗 – %2"
 
 #: app/healthcertificatemanager.cpp:168
-#, fuzzy, kde-format
-#| msgid "Recovery (%1)"
+#, kde-format
 msgctxt "%1 is a disease, %2 is a date"
 msgid "Recovery from %1 – %2"
-msgstr "復原 (%1)"
+msgstr "從 %1 康復 – %2"
 
 #: app/HealthCertificatePage.qml:19
 #, kde-format
@@ -1690,7 +1685,7 @@ msgid ""
 "p>"
 msgstr ""
 "<p>您可以用條碼掃描軟體掃描以下健康憑證來匯入它們：<ul><li>歐洲「數位綠色憑"
-"證」 (Digital Green Certificates)，包含疫苗、檢驗或復原資訊。</li><li>印度的"
+"證」 (Digital Green Certificates)，包含疫苗、檢驗或康復資訊。</li><li>印度的"
 "疫苗憑證。</li><li>在美國和加拿大的部分地區用的 SMART 健康卡 (SMART Health "
 "Cards, SHC)。</li></p>"
 
@@ -1717,7 +1712,7 @@ msgstr "出生日期"
 #: app/HealthCertificateRecovery.qml:50
 #, kde-format
 msgid "Recovery"
-msgstr "復原"
+msgstr "康復"
 
 #: app/HealthCertificateRecovery.qml:62 app/HealthCertificateTest.qml:65
 #: app/HealthCertificateVaccination.qml:77
@@ -2193,7 +2188,7 @@ msgstr "船班或渡輪"
 #, kde-format
 msgctxt "journey query search constraint, description"
 msgid "Hitch a ride"
-msgstr ""
+msgstr "搭便車"
 
 #: app/JourneyPathPage.qml:176
 #, kde-format
@@ -2326,7 +2321,7 @@ msgstr "%1 %2 (%3)"
 #: app/JourneySectionDelegate.qml:156
 #, kde-format
 msgid "Drive %1 (%2)"
-msgstr ""
+msgstr "駕駛 %1 (%2)"
 
 #: app/JourneySectionDelegate.qml:257 app/JourneySectionView.qml:120
 #: app/VehicleLayoutPage.qml:177
@@ -2349,7 +2344,7 @@ msgstr "行程"
 #: app/JourneySectionPage.qml:124 app/PublicTransportPage.qml:213
 #, kde-format
 msgid "Map"
-msgstr ""
+msgstr "地圖"
 
 #: app/JourneySectionStopDelegate.qml:165
 #, kde-format
@@ -2399,7 +2394,7 @@ msgstr "透過 Matrix 分享位置"
 #, kde-format
 msgctxt "map style"
 msgid "Normal map"
-msgstr ""
+msgstr "普通地圖"
 
 #: app/LiveStatusPage.qml:78
 #, kde-format
@@ -2552,11 +2547,11 @@ msgstr "人們開車靠左。"
 
 #: app/locationinformation.cpp:148
 msgid "Type A"
-msgstr ""
+msgstr "A 型"
 
 #: app/locationinformation.cpp:149
 msgid "Type B"
-msgstr ""
+msgstr "B 型"
 
 #: app/locationinformation.cpp:150
 msgid "Europlug"
@@ -2564,47 +2559,47 @@ msgstr "Europlug"
 
 #: app/locationinformation.cpp:151
 msgid "Type D"
-msgstr ""
+msgstr "D 型"
 
 #: app/locationinformation.cpp:152
 msgid "Type E"
-msgstr ""
+msgstr "E 型"
 
 #: app/locationinformation.cpp:153
 msgid "Schuko"
-msgstr ""
+msgstr "Schuko"
 
 #: app/locationinformation.cpp:154
 msgid "Type G"
-msgstr ""
+msgstr "G 型"
 
 #: app/locationinformation.cpp:155
 msgid "Type H"
-msgstr ""
+msgstr "H 型"
 
 #: app/locationinformation.cpp:156
 msgid "Type I"
-msgstr ""
+msgstr "I 型"
 
 #: app/locationinformation.cpp:157
 msgid "Type J"
-msgstr ""
+msgstr "J 型"
 
 #: app/locationinformation.cpp:158
 msgid "Type K"
-msgstr ""
+msgstr "K 型"
 
 #: app/locationinformation.cpp:159
 msgid "Type L"
-msgstr ""
+msgstr "L 型"
 
 #: app/locationinformation.cpp:160
 msgid "Type M"
-msgstr ""
+msgstr "M 型"
 
 #: app/locationinformation.cpp:161
 msgid "Type N"
-msgstr ""
+msgstr "N 型"
 
 #: app/main.cpp:221
 #, kde-format
@@ -2631,11 +2626,10 @@ msgid ""
 msgstr "提供多種中繼資料，像是火車站名稱、道路通行方向、插座類型等等。"
 
 #: app/main.cpp:225
-#, fuzzy, kde-format
-#| msgid "Open Map"
+#, kde-format
 msgctxt "@info:credit"
 msgid "OpenStreetMap"
-msgstr "開啟地圖"
+msgstr "OpenStreetMap 開放街圖"
 
 #: app/main.cpp:225
 #, kde-format
@@ -2647,13 +2641,13 @@ msgstr "提供室內與戶外地圖。©OpenStreetMap 貢獻者"
 #, kde-format
 msgctxt "@info:credit"
 msgid "OpenSSL"
-msgstr ""
+msgstr "OpenSSL"
 
 #: app/main.cpp:226
 #, kde-format
 msgctxt "@info:credit"
 msgid "Secure network interaction with TLS. © 1998-2018 The OpenSSL Project"
-msgstr ""
+msgstr "利用 TLS 的安全網路連線。© 1998-2018 OpenSSL 專案"
 
 #: app/main.cpp:227
 #, kde-format
@@ -2671,13 +2665,13 @@ msgstr "QR-Code 掃描。© 2016 ZXing Authors, © 2016 Nu-book Inc."
 #, kde-format
 msgctxt "@info:credit"
 msgid "Poppler"
-msgstr ""
+msgstr "Poppler"
 
 #: app/main.cpp:228
 #, kde-format
 msgctxt "@info:credit"
 msgid "PDF parsing"
-msgstr ""
+msgstr "PDF 剖析"
 
 #: app/main.cpp:231
 #, kde-format
@@ -2689,7 +2683,7 @@ msgstr "MapLibre Native Qt"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Copyright © MapLibre contributors."
-msgstr "Copyright © MapLibre 貢獻者."
+msgstr "Copyright © MapLibre 貢獻者。"
 
 #: app/main.cpp:232
 #, kde-format
@@ -2733,7 +2727,7 @@ msgstr "libqrencode"
 #, kde-format
 msgctxt "@info:credit"
 msgid "QR-Code Generation. © 2006-2018 Kentaro Fukuchi"
-msgstr ""
+msgstr "QR Code 產生。© 2006-2018 Kentaro Fukuchi"
 
 #: app/main.cpp:241
 #, kde-format
@@ -2787,13 +2781,13 @@ msgstr "安全密碼儲存。"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Olm"
-msgstr ""
+msgstr "Olm"
 
 #: app/main.cpp:247
 #, kde-format
 msgctxt "@info:credit"
 msgid "Matrix crypto library."
-msgstr ""
+msgstr "Matrix 加密函式庫。"
 
 #: app/main.cpp:255
 #, kde-format
@@ -2820,7 +2814,7 @@ msgstr "說明"
 #: app/Main.qml:89 app/WhatsNewDialog.qml:16
 #, kde-format
 msgid "What's new"
-msgstr ""
+msgstr "新功能"
 
 #: app/Main.qml:166
 #, fuzzy, kde-format
@@ -3200,7 +3194,7 @@ msgstr "顯示所有統計資料"
 #, kde-format
 msgctxt "@title:group"
 msgid "Data Portability"
-msgstr ""
+msgstr "資料攜帶"
 
 #: app/MyDataPage.qml:196 app/PassPage.qml:27 app/TripGroupsPage.qml:19
 #, kde-format
@@ -3423,27 +3417,22 @@ msgstr "已過期"
 #, kde-format
 msgctxt "seat reservation"
 msgid "Aisle"
-msgstr ""
+msgstr "走道"
 
 #: app/pkpass/PosterEventTicketSeatRow.qml:37
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Sections"
+#, kde-format
 msgctxt "seat reservation"
 msgid "Section"
-msgstr "區塊"
+msgstr "區段"
 
 #: app/pkpass/PosterEventTicketSeatRow.qml:45
-#, fuzzy, kde-format
-#| msgctxt "seat row"
-#| msgid "Row:"
+#, kde-format
 msgctxt "seat reservation"
 msgid "Row"
-msgstr "列："
+msgstr "列"
 
 #: app/pkpass/PosterEventTicketSeatRow.qml:53
-#, fuzzy, kde-format
-#| msgid "Seat"
+#, kde-format
 msgctxt "seat reservation"
 msgid "Seat"
 msgstr "座位"
@@ -3928,13 +3917,13 @@ msgstr "登入"
 #, kde-format
 msgctxt "@label"
 msgid "Homeserver url"
-msgstr ""
+msgstr "家伺服器網址"
 
 #: app/SettingsPage.qml:324
 #, kde-format
 msgctxt "@action:button"
 msgid "Login with OIDC"
-msgstr ""
+msgstr "用 OIDC 登入"
 
 #: app/SettingsPage.qml:334
 #, kde-format
@@ -4932,11 +4921,10 @@ msgid ""
 msgstr ""
 
 #: app/WelcomePage.qml:61
-#, fuzzy, kde-format
-#| msgid "Request permissions…"
+#, kde-format
 msgctxt "@title:group"
 msgid "Permissions"
-msgstr "請求權限…"
+msgstr "權限"
 
 #: app/WelcomePage.qml:90
 #, kde-format
@@ -4944,11 +4932,9 @@ msgid "Done!"
 msgstr "完成！"
 
 #: app/WhatsNewDialog.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Show More…"
+#, kde-format
 msgid "Show older changes…"
-msgstr "顯示更多…"
+msgstr "顯示更舊的變更…"
 
 #: matrix/matrixmanager.cpp:23 matrix/matrixmanager.cpp:120
 #, kde-format
