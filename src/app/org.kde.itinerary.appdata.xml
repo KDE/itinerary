@@ -959,6 +959,7 @@
       <description>
         <ul>
           <li>Improved location search, selecting a country to search in is no longer required.</li>
+          <li xml:lang="ar">تحسين البحث عن المواقع، حيث لم يعد من الضروري تحديد البلد الذي تريد البحث فيه.</li>
           <li xml:lang="ca">S'ha millorat la cerca de la ubicació, ja no es requereix seleccionar un país on cercar.</li>
           <li xml:lang="cs">Vylepšené vyhledávání podle lokality – již není nutné vybírat zemi, ve které se má vyhledávání provádět.</li>
           <li xml:lang="es">Se ha mejorado la búsqueda de ubicaciones: ya no es necesario seleccionar un país para realizar la búsqueda.</li>
@@ -971,6 +972,7 @@
           <li xml:lang="sv">Förbättrad platssökning, det krävs inte längre att man väljer ett land att söka.</li>
           <li xml:lang="uk">Удосконалено пошук місць, вибір країни для пошуку більше не потрібен.</li>
           <li>Warn on unreachable transfers.</li>
+          <li xml:lang="ar">التحذير من عمليات التحويل غير القابلة للتنفيذ.</li>
           <li xml:lang="ca">Avisa dels transbordaments inassolibles.</li>
           <li xml:lang="cs">Upozornění na nedosažitelné přepravy.</li>
           <li xml:lang="es">Avisar sobre transferencias inalcanzables.</li>
@@ -983,6 +985,7 @@
           <li xml:lang="sv">Varna för onåbara byten.</li>
           <li xml:lang="uk">Попередження про недоступні пересадки.</li>
           <li>New or improved travel document extractors for Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB,  easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling and Wizz Air.</li>
+          <li xml:lang="ar">أدوات جديدة أو محسّنة لاستخراج بيانات وثائق السفر الخاصة بـ: Airbnb، وArtiTicket، وBalearia، وbooking.com، وClorian، وDSB، وeasyJet، وEurostar، وeveeno، وEventbrite، وKLM، وLufthansa، وMovelia، وRenfe، وRyanair، وShinkansen، وUber، وVivaticket، وVueling، وWizz Air.</li>
           <li xml:lang="ca">Extractors de documents de viatge nous o millorats per a Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling i Wizz Air.</li>
           <li xml:lang="cs">Nové nebo vylepšené nástroje pro extrakci cestovních dokladů pro Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling a Wizz Air.</li>
           <li xml:lang="es">Extractores de documentos de viaje nuevos o mejorados para Airbnb, ArtiTicket, Balearia, booking.com, Clorian, DSB, easyJet, Eurostar, eveeno, Eventbrite, KLM, Lufthansa, Movelia, Renfe, Ryanair, Shinkansen, Uber, Vivaticket, Vueling y Wizz Air.</li>
