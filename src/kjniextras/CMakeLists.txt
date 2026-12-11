@@ -5,5 +5,5 @@ if(NOT ANDROID)
     return()
 endif()
 
-add_executable(kjnitest kjnitest.cpp)
+add_library(kjnitest kjnitest.cpp)
 target_link_libraries(kjnitest PRIVATE Qt6::Core)
