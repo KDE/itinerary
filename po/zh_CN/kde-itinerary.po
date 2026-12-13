@@ -42,12 +42,12 @@ msgstr "许可协议：<a href=\"%2\">%1</a>"
 #: app/AboutPage.qml:40
 #, kde-format
 msgid "KDE Itinerary uses public transport data from the following sources."
-msgstr ""
+msgstr "KDE Itinerary 使用来自以下来源的公共交通数据。"
 
 #: app/AboutPage.qml:51
 #, kde-format
 msgid "Developer information"
-msgstr ""
+msgstr "开发者信息"
 
 #: app/AboutPage.qml:59
 #, kde-format
@@ -62,7 +62,7 @@ msgstr "数据提取器特性列表："
 #: app/AboutPage.qml:78
 #, kde-format
 msgid "Extractor capabilities copied to clipboard"
-msgstr ""
+msgstr "数据提取器特性已复制到剪贴板"
 
 #: app/ActionsCard.qml:35
 #, kde-format
@@ -72,7 +72,7 @@ msgstr "出示登机牌"
 #: app/ActionsCard.qml:35 app/TicketPage.qml:151
 #, kde-format
 msgid "Show Ticket"
-msgstr ""
+msgstr "显示车票"
 
 #: app/ActionsCard.qml:44
 #, kde-format
@@ -104,12 +104,12 @@ msgstr "导出..."
 #: app/ActionsCard.qml:93
 #, kde-format
 msgid "Delete…"
-msgstr ""
+msgstr "删除…"
 
 #: app/ActionsCard.qml:142
 #, kde-format
 msgid "Delete Event"
-msgstr ""
+msgstr "删除活动"
 
 #: app/ActionsCard.qml:143
 #, kde-format
@@ -125,7 +125,7 @@ msgstr "导出预约"
 #: app/TicketPage.qml:141 app/TripGroupPage.qml:643
 #, kde-format
 msgid "Actions"
-msgstr ""
+msgstr "操作"
 
 #: app/ActionsCard.qml:183
 #, kde-format
@@ -136,7 +136,7 @@ msgstr "取消预订"
 #: app/ActionsCard.qml:184
 #, kde-format
 msgid "Check-in"
-msgstr "检入"
+msgstr "入住"
 
 #: app/ActionsCard.qml:185
 #, kde-format
@@ -174,42 +174,42 @@ msgstr "改签联运交通"
 #, kde-format
 msgctxt "journey query search constraint, title"
 msgid "Long distance trains"
-msgstr ""
+msgstr "长途列车"
 
 #: app/AlternativeJourneyPage.qml:78 app/DepartureQueryPage.qml:36
 #: app/JourneyFilterPage.qml:82 app/TransferPage.qml:116
 #, kde-format
 msgctxt "journey query search constraint, title"
 msgid "Local trains"
-msgstr ""
+msgstr "普速列车"
 
 #: app/AlternativeJourneyPage.qml:87 app/DepartureQueryPage.qml:44
 #: app/JourneyFilterPage.qml:92 app/TransferPage.qml:124
 #, kde-format
 msgctxt "journey query search constraint, title"
 msgid "Rapid transit"
-msgstr ""
+msgstr "轨道交通"
 
 #: app/AlternativeJourneyPage.qml:96 app/DepartureQueryPage.qml:52
 #: app/JourneyFilterPage.qml:102 app/TransferPage.qml:132
 #, kde-format
 msgctxt "journey query search constraint, title"
 msgid "Bus"
-msgstr ""
+msgstr "公交"
 
 #: app/AlternativeJourneyPage.qml:105 app/DepartureQueryPage.qml:60
 #: app/JourneyFilterPage.qml:112 app/TransferPage.qml:140
 #, kde-format
 msgctxt "journey query search constraint, title"
 msgid "Ferry"
-msgstr ""
+msgstr "轮渡"
 
 #: app/AlternativeJourneyPage.qml:114 app/DepartureQueryPage.qml:68
 #: app/JourneyFilterPage.qml:122
 #, kde-format
 msgctxt "journey query search constraint, title"
 msgid "Ride sharing"
-msgstr ""
+msgstr "顺风车"
 
 #: app/AlternativeJourneyPage.qml:123 app/DepartureQueryPage.qml:76
 #: app/JourneyFilterPage.qml:132
@@ -221,7 +221,7 @@ msgstr "飞机"
 #: app/AlternativeJourneyPage.qml:136
 #, kde-format
 msgid "Replace Journey"
-msgstr ""
+msgstr "替换行程"
 
 #: app/AlternativeJourneyPage.qml:137
 #, kde-format
@@ -272,7 +272,7 @@ msgstr[0] "已导入 %1 个健康证书。"
 #, kde-format
 msgctxt "%1 is an error message"
 msgid "Export failed: %1"
-msgstr ""
+msgstr "导出失败：%1"
 
 #: app/applicationcontroller.cpp:365 app/applicationcontroller.cpp:374
 #: app/applicationcontroller.cpp:469 app/applicationcontroller.cpp:478
@@ -284,7 +284,7 @@ msgstr "导出完成。"
 #: app/applicationcontroller.cpp:401
 #, kde-format
 msgid "Trip sent."
-msgstr ""
+msgstr "行程已发送。"
 
 #: app/applicationcontroller.cpp:505
 #, kde-format
@@ -300,7 +300,7 @@ msgstr "通行信息已发送。"
 #, kde-format
 msgctxt "%1 is an error message"
 msgid "Saving failed: %1"
-msgstr ""
+msgstr "保存失败：%1"
 
 #: app/applicationcontroller.cpp:643
 #, kde-format
@@ -323,7 +323,7 @@ msgstr "导入完成。"
 #, kde-format
 msgctxt "@action:button"
 msgid "Barcode Scan Mode"
-msgstr ""
+msgstr "条码扫描模式"
 
 #: app/BarcodeScanModeController.qml:41
 #, kde-format
@@ -333,23 +333,23 @@ msgstr "处于条形码扫描模式"
 #: app/BarcodeScannerPage.qml:18
 #, kde-format
 msgid "Scan Barcode"
-msgstr ""
+msgstr "扫描条码"
 
 #: app/BarcodeScannerPage.qml:81
 #, kde-format
 msgid "No camera available."
-msgstr ""
+msgstr "无可用摄像头。"
 
 #: app/BarcodeScannerPage.qml:94
 #, kde-format
 msgid "Light"
-msgstr ""
+msgstr "手电筒"
 
 #: app/BoatDelegate.qml:39 app/BoatEditor.qml:108 app/BoatPage.qml:39
 #, kde-format
 msgctxt "default transport name for a boat trip"
 msgid "Ferry"
-msgstr ""
+msgstr "轮渡"
 
 #: app/BoatDelegate.qml:71 app/BusDelegate.qml:120 app/TrainDelegate.qml:128
 #, kde-format
@@ -365,7 +365,7 @@ msgstr "新建船程"
 #: app/BoatEditor.qml:18
 #, kde-format
 msgid "Edit Boat Trip"
-msgstr ""
+msgstr "编辑乘船行程"
 
 #: app/BoatEditor.qml:69 app/BoatEditor.qml:166
 #, kde-format
@@ -403,62 +403,62 @@ msgstr "旅程"
 #, kde-format
 msgctxt "Boat departure"
 msgid "Departure"
-msgstr ""
+msgstr "出发"
 
 #: app/BoatEditor.qml:131
 #, kde-format
 msgctxt "Boat departure"
 msgid "Departure Time"
-msgstr ""
+msgstr "出发时间"
 
 #: app/BoatEditor.qml:135 app/BusEditor.qml:169 app/TrainEditor.qml:177
 #, kde-format
 msgid "Departure time has to be set."
-msgstr ""
+msgstr "必须设置出发时间。"
 
 #: app/BoatEditor.qml:140 app/BoatEditor.qml:199
 #, kde-format
 msgctxt "boat terminal"
 msgid "Terminal Name"
-msgstr ""
+msgstr "航站楼名称"
 
 #: app/BoatEditor.qml:143
 #, kde-format
 msgid "Departure terminal must not be empty."
-msgstr ""
+msgstr "出发航站楼不能为空。"
 
 #: app/BoatEditor.qml:160 app/BoatEditor.qml:224
 #, kde-format
 msgctxt "boat terminal"
 msgid "Terminal"
-msgstr ""
+msgstr "航站楼"
 
 #: app/BoatEditor.qml:174 app/BoatPage.qml:133
 #, kde-format
 msgctxt "Boat arrival"
 msgid "Arrival"
-msgstr ""
+msgstr "到达"
 
 #: app/BoatEditor.qml:181
 #, kde-format
 msgctxt "Boat arrival"
 msgid "Arrival Time"
-msgstr ""
+msgstr "到达时间"
 
 #: app/BoatEditor.qml:192 app/BusEditor.qml:252 app/TrainEditor.qml:273
 #, kde-format
 msgid "Arrival time has to be after the departure time."
-msgstr ""
+msgstr "到达时间必须晚于出发时间。"
 
 #: app/BoatEditor.qml:202
 #, kde-format
 msgid "Arrival terminal must not be empty."
-msgstr ""
+msgstr "到达航站楼不能为空。"
 
 #: app/BoatPage.qml:18
 #, kde-format
 msgid "Boat Ticket"
-msgstr ""
+msgstr "船票"
 
 #: app/BoatPage.qml:55 app/BusPage.qml:54 app/FlightPage.qml:61
 #: app/TrainPage.qml:70 app/TransferDelegate.qml:71
@@ -494,7 +494,7 @@ msgstr ""
 #, kde-format
 msgctxt "purchase a ticket"
 msgid "Book"
-msgstr ""
+msgstr "预订"
 
 #: app/BoatPage.qml:194 app/BusPage.qml:269 app/FlightPage.qml:291
 #: app/TrainPage.qml:337
@@ -532,7 +532,7 @@ msgstr ""
 #: app/BookingCard.qml:60
 #, kde-format
 msgid "Ticket number:"
-msgstr ""
+msgstr "票号："
 
 #: app/BookingCard.qml:70
 #, kde-format
@@ -559,13 +559,13 @@ msgstr "预约详情"
 #, kde-format
 msgctxt "canceled reservation"
 msgid "Canceled"
-msgstr ""
+msgstr "已取消"
 
 #: app/BookingEditorCard.qml:63
 #, kde-format
 msgctxt "canceled reservation"
 msgid "Booking has been canceled."
-msgstr ""
+msgstr "预订已取消。"
 
 #: app/BusDelegate.qml:38
 #, kde-format
@@ -613,7 +613,7 @@ msgstr "更改出发站点"
 #, kde-format
 msgctxt "bus departure"
 msgid "Change departure stop"
-msgstr ""
+msgstr "更改出发站点"
 
 #: app/BusEditor.qml:97 app/BusEditor.qml:311
 #, kde-format
@@ -625,7 +625,7 @@ msgstr "更改到达站点"
 #, kde-format
 msgctxt "bus arrival"
 msgid "Change arrival stop"
-msgstr ""
+msgstr "更改到达站点"
 
 #: app/BusEditor.qml:123
 #, kde-format
@@ -672,7 +672,7 @@ msgstr "出发车站不能为空。"
 #, kde-format
 msgctxt "bus stop"
 msgid "Stop"
-msgstr ""
+msgstr "站点"
 
 #: app/BusEditor.qml:232
 #, kde-format
@@ -717,7 +717,7 @@ msgstr ""
 #, kde-format
 msgctxt "bus station"
 msgid "Station"
-msgstr ""
+msgstr "车站"
 
 #: app/BusPage.qml:162
 #, kde-format
@@ -729,13 +729,13 @@ msgstr ""
 #, kde-format
 msgctxt "%1 is the transfer destination"
 msgid "Transfer to %1"
-msgstr ""
+msgstr "换乘至 %1"
 
 #: app/CalendarSelectionDialog.qml:16
 #, kde-format
 msgctxt "@title"
 msgid "Select Calendar"
-msgstr ""
+msgstr "选择日历"
 
 #: app/CarRentalDelegate.qml:32
 #, kde-format
@@ -751,7 +751,7 @@ msgstr "出租车上车信息"
 #, kde-format
 msgctxt "%1 is a date/time"
 msgid "Drop-off: %1"
-msgstr ""
+msgstr "下车时间：%1"
 
 #: app/CarRentalPage.qml:15 app/CarRentalPage.qml:22
 #, kde-format
@@ -766,13 +766,13 @@ msgstr "上车信息"
 #: app/CarRentalPage.qml:34 app/CarRentalPage.qml:59
 #, kde-format
 msgid "Time"
-msgstr ""
+msgstr "时间"
 
 #: app/CarRentalPage.qml:42 app/CarRentalPage.qml:67
 #: app/FormPlaceDelegate.qml:32 app/HotelPage.qml:83
 #, kde-format
 msgid "Location"
-msgstr ""
+msgstr "位置"
 
 #: app/CarRentalPage.qml:51
 #, kde-format
@@ -788,44 +788,44 @@ msgstr "车辆"
 #: app/HealthCertificateVaccination.qml:81
 #, kde-format
 msgid "Type"
-msgstr ""
+msgstr "类型"
 
 #: app/CarRentalPage.qml:89
 #, kde-format
 msgid "Model"
-msgstr ""
+msgstr "型号"
 
 #: app/CarRentalPage.qml:95
 #, kde-format
 msgid "Brand"
-msgstr ""
+msgstr "品牌"
 
 #: app/ContactCard.qml:22 app/ContactEditorCard.qml:27
 #, kde-format
 msgctxt "@title:group"
 msgid "Contact"
-msgstr ""
+msgstr "联系人"
 
 #: app/ContactCard.qml:29 app/ContactEditorCard.qml:35
 #, kde-format
 msgid "Telephone"
-msgstr ""
+msgstr "电话"
 
 #: app/ContactCard.qml:37 app/ContactEditorCard.qml:42
 #, kde-format
 msgid "Email"
-msgstr ""
+msgstr "电子邮件"
 
 #: app/ContactCard.qml:45 app/ContactEditorCard.qml:49 app/EventEditor.qml:131
 #: app/EventPage.qml:87
 #, kde-format
 msgid "Website"
-msgstr ""
+msgstr "网站"
 
 #: app/CurrencyConverterDelegate.qml:32 app/LocationInfoDelegate.qml:117
 #, kde-format
 msgid "Currency: %1"
-msgstr ""
+msgstr "货币：%1"
 
 #: app/DepartureQueryPage.qml:22
 #, kde-format
@@ -836,20 +836,20 @@ msgstr "出发时间"
 #, kde-format
 msgctxt "@action:button"
 msgid "Load earlier departures"
-msgstr ""
+msgstr "加载更早的班次"
 
 #: app/DepartureQueryPage.qml:163 app/JourneyQueryPage.qml:174
 #: app/TransferPage.qml:321
 #, kde-format
 msgctxt "@action:button"
 msgid "Load later connections"
-msgstr ""
+msgstr "加载更晚的班次"
 
 #: app/DepartureQueryPage.qml:172 app/JourneyQueryPage.qml:181
 #: app/TransferPage.qml:328
 #, kde-format
 msgid "Data providers:"
-msgstr ""
+msgstr "数据提供方："
 
 #: app/DepartureQueryPage.qml:180 app/JourneyQueryPage.qml:190
 #: app/TransferPage.qml:336
@@ -898,7 +898,7 @@ msgstr "删除"
 #: app/DocumentsCard.qml:99
 #, kde-format
 msgid "Documents"
-msgstr ""
+msgstr "文档"
 
 #: app/DocumentsCard.qml:111
 #, kde-format
@@ -971,7 +971,7 @@ msgstr "新建事件"
 #, kde-format
 msgctxt "event as in concert/conference/show, not as in appointment"
 msgid "Edit Event"
-msgstr ""
+msgstr "编辑活动"
 
 #: app/EventEditor.qml:66 app/EventPage.qml:15
 #, kde-format
@@ -983,54 +983,54 @@ msgstr "活动"
 #, kde-format
 msgctxt "event name"
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: app/EventEditor.qml:77 app/HotelEditor.qml:74 app/RestaurantEditor.qml:77
 #, kde-format
 msgid "Name must not be empty."
-msgstr ""
+msgstr "名称不能为空。"
 
 #: app/EventEditor.qml:81 app/EventPage.qml:69
 #, kde-format
 msgctxt "time of entrance"
 msgid "Entrance"
-msgstr ""
+msgstr "入场"
 
 #: app/EventEditor.qml:100
 #, kde-format
 msgid "Entrance time has to be before the start time."
-msgstr ""
+msgstr "入场时间必须早于开始时间。"
 
 #: app/EventEditor.qml:106 app/EventPage.qml:75 app/RestaurantEditor.qml:99
 #, kde-format
 msgid "Start Time"
-msgstr ""
+msgstr "开始时间"
 
 #: app/EventEditor.qml:110 app/RestaurantEditor.qml:103
 #, kde-format
 msgid "Start time has to be set."
-msgstr ""
+msgstr "必须设置开始时间。"
 
 #: app/EventEditor.qml:114 app/EventPage.qml:81 app/RestaurantEditor.qml:108
 #, kde-format
 msgid "End Time"
-msgstr ""
+msgstr "结束时间"
 
 #: app/EventEditor.qml:125 app/RestaurantEditor.qml:119
 #, kde-format
 msgid "End time has to be after the start time."
-msgstr ""
+msgstr "结束时间必须晚于开始时间。"
 
 #: app/EventEditor.qml:138
 #, kde-format
 msgid "Venue"
-msgstr ""
+msgstr "场馆"
 
 #: app/EventEditor.qml:144
 #, kde-format
 msgctxt "venue name"
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: app/EventPage.qml:98
 #, kde-format
@@ -1056,12 +1056,12 @@ msgstr "作为 GPX 文件..."
 #: app/ExportMenuDialog.qml:57
 #, kde-format
 msgid "Send to %1"
-msgstr ""
+msgstr "发送至 %1"
 
 #: app/ExportMenuDialog.qml:81
 #, kde-format
 msgid "Itinerary file (*.itinerary)"
-msgstr ""
+msgstr "行程文件 (*.itinerary)"
 
 #: app/ExportMenuDialog.qml:98 app/FavoriteLocationPage.qml:38
 #: app/FavoriteLocationPage.qml:46
@@ -1197,7 +1197,7 @@ msgstr ""
 #, kde-format
 msgctxt "flight departure"
 msgid "Departure"
-msgstr "出发时间"
+msgstr "出发"
 
 #: app/FlightEditor.qml:99 app/FlightEditor.qml:168 app/FlightPage.qml:166
 #: app/FlightPage.qml:230
@@ -1261,7 +1261,7 @@ msgstr ""
 #, kde-format
 msgctxt "flight arrival"
 msgid "Arrival"
-msgstr "到达信息"
+msgstr "到达"
 
 #: app/FlightEditor.qml:171
 #, kde-format
@@ -1387,7 +1387,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Share"
-msgstr ""
+msgstr "分享"
 
 #: app/FormPlaceDelegate.qml:125
 #, kde-format
@@ -1399,13 +1399,13 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "View on Map"
-msgstr ""
+msgstr "在地图上查看"
 
 #: app/FormPlaceDelegate.qml:145
 #, kde-format
 msgctxt "@action:button Start route guidance to location"
 msgid "Navigate"
-msgstr ""
+msgstr "导航"
 
 #: app/FormPlaceDelegate.qml:156
 #, kde-format
@@ -1427,28 +1427,28 @@ msgstr ""
 #: app/FormPlaceEditorDelegate.qml:80
 #, kde-format
 msgid "Invalid postal code format for this country."
-msgstr ""
+msgstr "邮政编码格式不符合该国家/地区的要求。"
 
 #: app/FormPlaceEditorDelegate.qml:86
 #, kde-format
 msgid "City"
-msgstr ""
+msgstr "城市"
 
 #: app/FormPlaceEditorDelegate.qml:104
 #, kde-format
 msgid "Region"
-msgstr ""
+msgstr "地区"
 
 #: app/FormPlaceEditorDelegate.qml:130 app/HealthCertificateTest.qml:105
 #: app/HealthCertificateVaccination.qml:111
 #, kde-format
 msgid "Country"
-msgstr ""
+msgstr "国家"
 
 #: app/FormPlaceEditorDelegate.qml:201
 #, kde-format
 msgid "Coordinates"
-msgstr ""
+msgstr "坐标"
 
 #: app/FormPlaceEditorDelegate.qml:202
 #, kde-format
@@ -1501,7 +1501,7 @@ msgstr ""
 #: app/FormPriceEditDelegate.qml:94
 #, kde-format
 msgid "Not a valid number."
-msgstr ""
+msgstr "数字无效。"
 
 #: app/GenericPkPassPage.qml:21
 #, kde-format
@@ -1516,12 +1516,12 @@ msgstr "Apple 钱包通行证文件 (*.pkpass)"
 #: app/GenericPkPassPage.qml:37 app/ProgramMembershipPage.qml:38
 #, kde-format
 msgid "Delete Pass"
-msgstr ""
+msgstr "删除凭证"
 
 #: app/GenericPkPassPage.qml:38 app/ProgramMembershipPage.qml:39
 #, kde-format
 msgid "Do you really want to delete this pass?"
-msgstr ""
+msgstr "确定要删除此凭证吗？"
 
 #: app/GenericPkPassPage.qml:55 app/TicketPage.qml:164
 #: app/TripGroupPage.qml:649
@@ -1866,13 +1866,13 @@ msgstr ""
 #, kde-format
 msgctxt "hotel checkin"
 msgid "Check-in"
-msgstr ""
+msgstr "入住"
 
 #: app/HotelDelegate.qml:109 app/HotelEditor.qml:108
 #, kde-format
 msgctxt "hotel checkout"
 msgid "Check-out"
-msgstr ""
+msgstr "退房"
 
 #: app/HotelEditor.qml:19
 #, kde-format
@@ -1887,7 +1887,7 @@ msgstr "修改酒店预订"
 #: app/HotelEditor.qml:49
 #, kde-format
 msgid "Hotel"
-msgstr ""
+msgstr "酒店"
 
 #: app/HotelEditor.qml:65
 #, kde-format
@@ -1904,17 +1904,17 @@ msgstr ""
 #: app/HotelEditor.qml:104
 #, kde-format
 msgid "Check-in time has to be set."
-msgstr ""
+msgstr "必须设置入住时间。"
 
 #: app/HotelEditor.qml:120
 #, kde-format
 msgid "Check-out time has to be set."
-msgstr ""
+msgstr "必须设置退房时间。"
 
 #: app/HotelEditor.qml:122
 #, kde-format
 msgid "Check-out time has to be after the check-in time."
-msgstr ""
+msgstr "退房时间必须晚于入住时间。"
 
 #: app/HotelEditor.qml:133 app/HotelPage.qml:100
 #, kde-format
@@ -1929,12 +1929,12 @@ msgstr "酒店预订"
 #: app/HotelPage.qml:52
 #, kde-format
 msgid "Check-in time"
-msgstr ""
+msgstr "入住时间"
 
 #: app/HotelPage.qml:58
 #, kde-format
 msgid "Check-out time"
-msgstr ""
+msgstr "退房时间"
 
 #: app/ImportAction.qml:23 app/TripGroupPage.qml:446
 #, kde-format
@@ -2011,7 +2011,7 @@ msgstr "从法国铁路预订号导入"
 #, kde-format
 msgctxt "%1 is an error message"
 msgid "Import failed: %1"
-msgstr ""
+msgstr "导入失败：%1"
 
 #: app/importcontroller.cpp:158
 #, kde-format
@@ -2026,7 +2026,7 @@ msgstr "未找到要导入的内容。"
 #: app/importcontroller.cpp:468
 #, kde-format
 msgid "No importable events found in this calendar."
-msgstr ""
+msgstr "此日历中未找到可导入的活动。"
 
 #: app/importcontroller.cpp:643
 #, kde-format
@@ -2143,17 +2143,17 @@ msgstr "使用 Vespucci 编辑"
 #: app/IndoorMapPage.qml:287
 #, kde-format
 msgid "Navigate from here"
-msgstr ""
+msgstr "从此处出发导航"
 
 #: app/IndoorMapPage.qml:296
 #, kde-format
 msgid "Navigate to here"
-msgstr ""
+msgstr "导航至此处"
 
 #: app/IndoorMapPage.qml:307
 #, kde-format
 msgid "Show information"
-msgstr ""
+msgstr "显示信息"
 
 #: app/JourneyFilterPage.qml:15
 #, kde-format
@@ -2170,37 +2170,37 @@ msgstr "运输方式"
 #, kde-format
 msgctxt "journey query search constraint, description"
 msgid "High speed or intercity trains"
-msgstr ""
+msgstr "高速或城际列车"
 
 #: app/JourneyFilterPage.qml:83
 #, kde-format
 msgctxt "journey query search constraint, description"
 msgid "Regional or local trains"
-msgstr ""
+msgstr "区域或普速列车"
 
 #: app/JourneyFilterPage.qml:93
 #, kde-format
 msgctxt "journey query search constraint, description"
 msgid "Rapid transit, metro, trams"
-msgstr ""
+msgstr "轨道交通、地铁、有轨电车"
 
 #: app/JourneyFilterPage.qml:103
 #, kde-format
 msgctxt "journey query search constraint, description"
 msgid "Local or regional bus services"
-msgstr ""
+msgstr "本地或区域公交线路"
 
 #: app/JourneyFilterPage.qml:113
 #, kde-format
 msgctxt "journey query search constraint, description"
 msgid "Boats or ferries"
-msgstr ""
+msgstr "船舶或轮渡"
 
 #: app/JourneyFilterPage.qml:123
 #, kde-format
 msgctxt "journey query search constraint, description"
 msgid "Hitch a ride"
-msgstr ""
+msgstr "搭便车"
 
 #: app/JourneyPathPage.qml:176
 #, kde-format
@@ -2217,7 +2217,7 @@ msgstr "选择"
 #, kde-format
 msgctxt "@action:button"
 msgid "Load earlier connections"
-msgstr ""
+msgstr "加载更早的班次"
 
 #: app/JourneyQueryPage.qml:194
 #, kde-format
@@ -2233,31 +2233,31 @@ msgstr "仍在获取结果..."
 #: app/JourneyRequestPage.qml:40 app/JourneyRequestPage.qml:98
 #, kde-format
 msgid "Select Journey"
-msgstr ""
+msgstr "选择行程"
 
 #: app/JourneyRequestPage.qml:73 app/JourneyRequestPage.qml:143
 #, kde-format
 msgctxt "departure train station"
 msgid "Select Departure Stop"
-msgstr ""
+msgstr "选择出发站点"
 
 #: app/JourneyRequestPage.qml:85 app/JourneyRequestPage.qml:151
 #, kde-format
 msgctxt "arrival train station"
 msgid "Select Arrival Stop"
-msgstr ""
+msgstr "选择到达站点"
 
 #: app/JourneyRequestPage.qml:142
 #, kde-format
 msgctxt "departure train station"
 msgid "From:"
-msgstr ""
+msgstr "从："
 
 #: app/JourneyRequestPage.qml:150
 #, kde-format
 msgctxt "arrival train station"
 msgid "To:"
-msgstr ""
+msgstr "到："
 
 #: app/JourneyRequestPage.qml:165
 #, kde-format
@@ -2281,13 +2281,13 @@ msgstr "到达信息"
 #, kde-format
 msgctxt "train or bus departure"
 msgid "Departure time"
-msgstr ""
+msgstr "出发时间"
 
 #: app/JourneyRequestPage.qml:187
 #, kde-format
 msgctxt "train or bus arrival"
 msgid "Arrival time"
-msgstr ""
+msgstr "到达时间"
 
 #: app/JourneyRequestPage.qml:193
 #, kde-format
@@ -2298,12 +2298,12 @@ msgstr "筛选"
 #: app/JourneyRequestPage.qml:205
 #, kde-format
 msgid "Search Journey"
-msgstr ""
+msgstr "搜索行程"
 
 #: app/JourneySectionDelegate.qml:143
 #, kde-format
 msgid "To %1"
-msgstr ""
+msgstr "开往 %1"
 
 #: app/JourneySectionDelegate.qml:147
 #, kde-format
@@ -2340,7 +2340,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Show More…"
-msgstr ""
+msgstr "显示更多…"
 
 #: app/JourneySectionPage.qml:18
 #, kde-format
@@ -2351,24 +2351,24 @@ msgstr "旅程详情"
 #: app/PublicTransportPage.qml:208
 #, kde-format
 msgid "Journey"
-msgstr ""
+msgstr "行程"
 
 #: app/JourneySectionPage.qml:124 app/PublicTransportPage.qml:213
 #, kde-format
 msgid "Map"
-msgstr ""
+msgstr "地图"
 
 #: app/JourneySectionStopDelegate.qml:165
 #, kde-format
 msgid "Show location"
-msgstr ""
+msgstr "显示位置"
 
 #: app/JourneySectionView.qml:65 app/TimelineDelegateDepartureLayout.qml:82
 #: app/VehicleLayoutPage.qml:79
 #, kde-format
 msgctxt "Direction of the transport mode"
 msgid "To %1"
-msgstr ""
+msgstr "开往 %1"
 
 #: app/JourneySummaryDelegate.qml:62
 #, kde-format
@@ -2380,12 +2380,12 @@ msgstr[0] "%1 次换乘"
 #: app/JourneySummaryDelegate.qml:121
 #, kde-format
 msgid "Click to extend"
-msgstr ""
+msgstr "点击展开"
 
 #: app/livedatamanager.cpp:834
 #, kde-format
 msgid "Itinerary change"
-msgstr "行程更变"
+msgstr "行程变更"
 
 #: app/LiveStatusPage.qml:21 app/Main.qml:68
 #, kde-format
@@ -2805,13 +2805,13 @@ msgstr "Matrix 加密库。"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Open Itinerary on the given page"
-msgstr ""
+msgstr "在指定页面打开 Itinerary"
 
 #: app/main.cpp:261
 #, kde-format
 msgctxt "@info:shell"
 msgid "Files or URLs to import."
-msgstr ""
+msgstr "要导入的文件或 URL。"
 
 #: app/Main.qml:76 app/WelcomePage.qml:53
 #, kde-format
@@ -2826,7 +2826,7 @@ msgstr "帮助"
 #: app/Main.qml:89 app/WhatsNewDialog.qml:16
 #, kde-format
 msgid "What's new"
-msgstr ""
+msgstr "新特性"
 
 #: app/Main.qml:166
 #, kde-format
@@ -2848,7 +2848,7 @@ msgstr "Matrix 会话验证"
 #: app/MapStopoverInfoSheetDrawer.qml:85
 #, kde-format
 msgid "Occupancy"
-msgstr ""
+msgstr "拥挤程度"
 
 #: app/MapStopoverInfoSheetDrawer.qml:112 app/StopoverDetailsPage.qml:124
 #, kde-format
@@ -3060,7 +3060,7 @@ msgstr "由于未知错误，会话验证被取消。"
 #, kde-format
 msgctxt "Matrix session verification"
 msgid "Emoji Verification"
-msgstr ""
+msgstr "表情符号验证"
 
 #: app/MatrixKeyVerificationPage.qml:117
 #, kde-format
@@ -3222,7 +3222,7 @@ msgstr "导入备份"
 #, kde-format
 msgctxt "@action:button"
 msgid "Export"
-msgstr ""
+msgstr "导出"
 
 #: app/MyDataPage.qml:227
 #, kde-format
@@ -3251,7 +3251,7 @@ msgstr "我的数据"
 #, kde-format
 msgctxt "@title:tab"
 msgid "Current Ticket"
-msgstr ""
+msgstr "当前车票"
 
 #: app/notificationhelper.cpp:59
 #, kde-format
@@ -3328,7 +3328,7 @@ msgstr "新的到达站台：%1"
 #: app/onlineimport/db.qml:28 app/onlineimport/sncf.qml:28
 #, kde-format
 msgid "Family name"
-msgstr ""
+msgstr "姓氏"
 
 #: app/onlineimport/db.qml:33
 #, kde-format
@@ -3343,22 +3343,22 @@ msgstr "订单编号或预定参考号"
 #: app/onlineimport/sncf.qml:38
 #, kde-format
 msgid "Booking reference"
-msgstr ""
+msgstr "预订编号"
 
 #: app/OnlineImportPage.qml:16
 #, kde-format
 msgid "Import Online Ticket"
-msgstr ""
+msgstr "导入在线车票"
 
 #: app/OnlineImportPage.qml:30
 #, kde-format
 msgid "No ticket found"
-msgstr ""
+msgstr "未找到车票"
 
 #: app/OnlineImportPage.qml:35
 #, kde-format
 msgid "Online Ticket"
-msgstr ""
+msgstr "在线车票"
 
 #: app/OnlineImportPage.qml:54
 #, kde-format
@@ -3386,7 +3386,7 @@ msgstr ""
 #: app/PassPage.qml:19
 #, kde-format
 msgid "Passes and Programs"
-msgstr ""
+msgstr "凭证与会员计划"
 
 #: app/PassPage.qml:22
 #, kde-format
@@ -3410,19 +3410,19 @@ msgstr "手动添加"
 #, kde-format
 msgctxt "not yet expired tickets"
 msgid "Valid"
-msgstr ""
+msgstr "有效"
 
 #: app/PassPage.qml:90
 #, kde-format
 msgctxt "not yet valid tickets"
 msgid "Future"
-msgstr ""
+msgstr "未生效"
 
 #: app/PassPage.qml:112
 #, kde-format
 msgctxt "no longer valid tickets"
 msgid "Expired"
-msgstr ""
+msgstr "已过期"
 
 #: app/pkpass/PosterEventTicketSeatRow.qml:29
 #, kde-format
@@ -3461,7 +3461,7 @@ msgstr "活动门票"
 #: app/PkPassPage.qml:22
 #, kde-format
 msgid "Pass"
-msgstr ""
+msgstr "凭证"
 
 #: app/ProgramMembershipCard.qml:22 app/ProgramMembershipEditorCard.qml:33
 #, kde-format
@@ -3474,7 +3474,7 @@ msgstr "折扣计划信息"
 #: app/TicketPage.qml:115
 #, kde-format
 msgid "Number"
-msgstr ""
+msgstr "编号"
 
 #: app/ProgramMembershipCard.qml:48 app/ProgramMembershipPage.qml:114
 #, kde-format
@@ -3550,17 +3550,17 @@ msgstr ""
 #: app/ReservationDeletionDialog.qml:30
 #, kde-format
 msgid "Delete Selected"
-msgstr ""
+msgstr "删除所选"
 
 #: app/ReservationDeletionDialog.qml:42
 #, kde-format
 msgid "Delete All"
-msgstr ""
+msgstr "全部删除"
 
 #: app/ReservationDocumentsCard.qml:19
 #, kde-format
 msgid "Documents and Tickets"
-msgstr ""
+msgstr "文档与车票"
 
 #: app/reservationhelper.cpp:137
 #, kde-format
@@ -3635,38 +3635,38 @@ msgstr ""
 #: app/ScamWarningFormDelegate.qml:21
 #, kde-format
 msgid "This airport might not be quite where its name suggests it is."
-msgstr ""
+msgstr "此机场的实际位置可能与名称所指的位置不符。"
 
 #: app/ScamWarningFormDelegate.qml:23
 #, kde-format
 msgid "This port might not be quite where its name suggests it is."
-msgstr ""
+msgstr "此港口的实际位置可能与名称所指的位置不符。"
 
 #: app/ScamWarningFormDelegate.qml:37
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Ignore warning"
-msgstr ""
+msgstr "忽略警告"
 
 #: app/ScamWarningFormDelegate.qml:50
 #, kde-format
 msgid "Ignore Warning"
-msgstr ""
+msgstr "忽略警告"
 
 #: app/ScamWarningFormDelegate.qml:51
 #, kde-format
 msgid "Do you want to ignore the warning permanently or for this trip only?"
-msgstr ""
+msgstr "要永久忽略此警告，还是仅对本次行程忽略？"
 
 #: app/ScamWarningFormDelegate.qml:54
 #, kde-format
 msgid "Ignore permanently"
-msgstr ""
+msgstr "永久忽略"
 
 #: app/ScamWarningFormDelegate.qml:63
 #, kde-format
 msgid "Ignore for this trip"
-msgstr ""
+msgstr "仅本次行程忽略"
 
 #: app/SettingsPage.qml:20
 #, kde-format
@@ -3841,12 +3841,12 @@ msgstr "通知权限可用"
 #: app/WelcomePage.qml:79
 #, kde-format
 msgid "No further action required."
-msgstr ""
+msgstr "无需进一步操作。"
 
 #: app/SettingsPage.qml:195
 #, kde-format
 msgid "Onboard Status"
-msgstr ""
+msgstr "车上状态"
 
 #: app/SettingsPage.qml:202
 #, kde-format
@@ -4241,7 +4241,7 @@ msgstr "出发时间"
 #: app/TouristAttractionPage.qml:42
 #, kde-format
 msgid "Departure Time"
-msgstr ""
+msgstr "出发时间"
 
 #: app/TouristAttractionPage.qml:49
 #, kde-format
@@ -4251,7 +4251,7 @@ msgstr "到达信息"
 #: app/TouristAttractionPage.qml:54
 #, kde-format
 msgid "Arrival Time"
-msgstr ""
+msgstr "到达时间"
 
 #: app/TrainDelegate.qml:46 app/TrainDelegate.qml:113
 #, kde-format
@@ -4305,7 +4305,7 @@ msgstr "更改出发车站"
 #, kde-format
 msgctxt "train departure"
 msgid "Change departure station"
-msgstr ""
+msgstr "更改出发车站"
 
 #: app/TrainEditor.qml:104 app/TrainEditor.qml:348
 #, kde-format
@@ -4317,13 +4317,13 @@ msgstr "更改到达车站"
 #, kde-format
 msgctxt "train arrival"
 msgid "Change arrival station"
-msgstr ""
+msgstr "更改到达车站"
 
 #: app/TrainEditor.qml:149
 #, kde-format
 msgctxt "@title:group"
 msgid "Train"
-msgstr ""
+msgstr "列车"
 
 #: app/TrainEditor.qml:158
 #, kde-format
@@ -4335,13 +4335,13 @@ msgstr "车次"
 #, kde-format
 msgctxt "train departure"
 msgid "Departure"
-msgstr ""
+msgstr "出发"
 
 #: app/TrainEditor.qml:173
 #, kde-format
 msgctxt "Train departure"
 msgid "Departure Time"
-msgstr ""
+msgstr "出发时间"
 
 #: app/TrainEditor.qml:186 app/TrainEditor.qml:283
 #, kde-format
@@ -4359,26 +4359,26 @@ msgstr "出发车站不能为空。"
 msgid ""
 "Specifying the departure and arrival location helps Itinerary to find up-to-"
 "date information for the train this reservation is valid for."
-msgstr ""
+msgstr "指定出发和到达地点有助于 Itinerary 为此预订所对应的车次查找最新信息。"
 
 #: app/TrainEditor.qml:232 app/TrainEditor.qml:334 app/TrainPage.qml:151
 #: app/TrainPage.qml:231
 #, kde-format
 msgctxt "train station"
 msgid "Station"
-msgstr ""
+msgstr "车站"
 
 #: app/TrainEditor.qml:253
 #, kde-format
 msgctxt "train arrival"
 msgid "Arrival"
-msgstr ""
+msgstr "到达"
 
 #: app/TrainEditor.qml:262
 #, kde-format
 msgctxt "Train arrival"
 msgid "Arrival Time"
-msgstr ""
+msgstr "到达时间"
 
 #: app/TrainEditor.qml:286
 #, kde-format
@@ -4395,13 +4395,13 @@ msgstr "座位信息"
 #, kde-format
 msgctxt "carriage on a train"
 msgid "Coach"
-msgstr ""
+msgstr "车厢"
 
 #: app/TrainEditor.qml:376
 #, kde-format
 msgctxt "seating class on a train"
 msgid "Class"
-msgstr ""
+msgstr "等级"
 
 #: app/TrainPage.qml:23
 #, kde-format
@@ -4412,7 +4412,7 @@ msgstr "火车票"
 #, kde-format
 msgctxt "Train departure"
 msgid "Departure"
-msgstr ""
+msgstr "出发"
 
 #: app/TrainPage.qml:180
 #, kde-format
@@ -4423,7 +4423,7 @@ msgstr "离站列车编组"
 #, kde-format
 msgctxt "Train arrival"
 msgid "Arrival"
-msgstr ""
+msgstr "到达"
 
 #: app/TrainPage.qml:262
 #, kde-format
@@ -4678,7 +4678,7 @@ msgstr "导出行程"
 #: app/TripGroupPage.qml:301
 #, kde-format
 msgid "Delete Trip"
-msgstr ""
+msgstr "删除行程"
 
 #: app/TripGroupPage.qml:302
 #, kde-format
@@ -4760,13 +4760,13 @@ msgstr "下载地图"
 #: app/TripGroupPage.qml:700
 #, kde-format
 msgid "Delete trip"
-msgstr ""
+msgstr "删除行程"
 
 #: app/TripGroupPage.qml:726
 #, kde-format
 msgctxt "@action:button"
 msgid "Go To Now"
-msgstr ""
+msgstr "回到当前"
 
 #: app/TripGroupPage.qml:734 app/TripGroupsPage.qml:87
 #: app/TripGroupsPage.qml:125
@@ -4850,13 +4850,13 @@ msgstr "列车编组"
 #, kde-format
 msgctxt "%1 is a date/time"
 msgid "Departure: %1"
-msgstr ""
+msgstr "出发：%1"
 
 #: app/VehicleLayoutPage.qml:97
 #, kde-format
 msgctxt "%1 is a date/time"
 msgid "Arrival: %1"
-msgstr ""
+msgstr "到达：%1"
 
 #: app/VehicleLayoutPage.qml:126
 #, kde-format
@@ -4878,13 +4878,13 @@ msgstr "客车 %1"
 #, kde-format
 msgctxt "precipitation"
 msgid "%1 mm"
-msgstr ""
+msgstr "%1 毫米"
 
 #: app/WeatherForecastDelegate.qml:72 app/WeatherForecastPage.qml:118
 #, kde-format
 msgctxt "windSpeed"
 msgid "%1 m/s"
-msgstr ""
+msgstr "%1 米/秒"
 
 #: app/WelcomePage.qml:16
 #, kde-format
@@ -4895,19 +4895,19 @@ msgstr "欢迎！"
 #, kde-format
 msgctxt "@title:group"
 msgid "Setup"
-msgstr ""
+msgstr "初始设置"
 
 #: app/WelcomePage.qml:33
 #, kde-format
 msgid ""
 "Select your home country for currency conversions and power plug "
 "compatibility warnings to work."
-msgstr ""
+msgstr "选择您所在的国家/地区，以启用货币换算和电源插头兼容性警告功能。"
 
 #: app/WelcomePage.qml:36
 #, kde-format
 msgid "Use online services"
-msgstr ""
+msgstr "使用在线服务"
 
 #: app/WelcomePage.qml:37
 #, kde-format
@@ -4917,39 +4917,41 @@ msgid ""
 "enable all this here, or check the settings for much more finegrained "
 "control over which services to use."
 msgstr ""
+"KDE Itinerary 默认禁用所有需要联网的功能，例如获取实时交通数据或天气预报。您"
+"可以在此处全部启用，也可以在设置中对具体使用的服务进行更精细的控制。"
 
 #: app/WelcomePage.qml:54
 #, kde-format
 msgid ""
 "Review the settings for more finegrained control over which online services "
 "to use."
-msgstr ""
+msgstr "如需更精细地控制使用哪些在线服务，请查看设置。"
 
 #: app/WelcomePage.qml:61
 #, kde-format
 msgctxt "@title:group"
 msgid "Permissions"
-msgstr ""
+msgstr "权限"
 
 #: app/WelcomePage.qml:90
 #, kde-format
 msgid "Done!"
-msgstr ""
+msgstr "完成！"
 
 #: app/WhatsNewDialog.qml:77
 #, kde-format
 msgid "Show older changes…"
-msgstr ""
+msgstr "显示更早的更改…"
 
 #: matrix/matrixmanager.cpp:23 matrix/matrixmanager.cpp:120
 #, kde-format
 msgid "Syncing…"
-msgstr ""
+msgstr "正在同步…"
 
 #: matrix/matrixmanager.cpp:57
 #, kde-format
 msgid "This server does not support logging in using a password"
-msgstr ""
+msgstr "此服务器不支持使用密码登录"
 
 #: matrix/matrixmanager.cpp:105
 #, kde-format
