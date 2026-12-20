@@ -280,7 +280,7 @@ QString Localizer::formatCurrency(double value, const QString &isoCode)
 QString Localizer::formatAltitude(double altitude)
 {
     // TODO imperial unit support
-    return i18nc("altitude in meter", "%1m").arg((int)altitude);
+    return i18nc("altitude in meter", "%1m", QLocale().toString((int)altitude));
 }
 
 #include "moc_localizer.cpp"
