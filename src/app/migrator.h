@@ -3,7 +3,7 @@
     SPDX-License-Identifier: LGPL-2.0-or-later
 */
 
-#ifndef MIGRATOR_H
+#pragma once
 
 /** Configuration and data format migration. */
 class Migrator
@@ -17,5 +17,3 @@ private:
     static void moveLiveData();
     static void recomputeBatchTimes();
 };
-
-#endif
