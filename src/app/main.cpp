@@ -102,7 +102,6 @@
 
 #if HAVE_MAPLIBRE
 #include <QMapLibre/Utils>
-#include <QVulkanInstance>
 #include <QtQuick/QSGRendererInterface>
 #endif
 
