@@ -64,7 +64,7 @@
 #include <KPkPass/BoardingPass>
 #include <KPkPass/Field>
 
-#ifdef HAVE_DBUS
+#if HAVE_DBUS
 #include <KDBusService>
 #include <KWindowSystem>
 #endif
