@@ -15,8 +15,6 @@ class BrightnessBackend : public QObject
 public:
     explicit BrightnessBackend(QObject *parent = nullptr)
         : QObject(parent)
-        , m_maximized()
-        , m_previousValue()
     {
     }
     ~BrightnessBackend() override = default;
@@ -30,8 +28,8 @@ protected:
     virtual float maxBrightness() const = 0;
 
 private:
-    bool m_maximized;
-    int m_previousValue;
+    bool m_maximized = false;
+    float m_previousValue = {};
 };
 
 class BrightnessManager : public QObject
@@ -48,7 +46,7 @@ public Q_SLOTS:
     void toggleBrightness();
 
 private:
-    BrightnessBackend *m_backend;
+    BrightnessBackend *m_backend = nullptr;
 };
 
 #endif //  BRIGHTNESSMANAGER_H
