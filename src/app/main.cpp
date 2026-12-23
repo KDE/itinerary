@@ -64,10 +64,11 @@
 #include <KPkPass/BoardingPass>
 #include <KPkPass/Field>
 
-#ifndef Q_OS_ANDROID
+#ifdef HAVE_DBUS
 #include <KDBusService>
 #include <KWindowSystem>
-#else
+#endif
+#ifdef Q_OS_ANDROID
 #include <KColorSchemeManager>
 #endif
 
@@ -264,7 +265,7 @@ int main(int argc, char **argv)
     KCrash::initialize();
 #endif
 
-#if !defined(Q_OS_ANDROID) && !defined(Q_OS_HAIKU)
+#if HAVE_DBUS
     KDBusService service(KDBusService::Unique);
 #endif
 
@@ -357,7 +358,7 @@ int main(int argc, char **argv)
     appController.setTripGroupManager(&tripGroupMgr);
     appController.setPassManager(&passMgr);
     appController.setContextTripGroupId(tripGroupModel.currentTripGroupId());
-#if !defined(Q_OS_ANDROID) && !defined(Q_OS_HAIKU)
+#if HAVE_DBUS
     QObject::connect(&service, &KDBusService::activateRequested, [&](const QStringList &args, const QString &workingDir) {
         qCDebug(Log) << "remote activation" << args << workingDir;
         if (!args.isEmpty()) {
