@@ -28,8 +28,9 @@ BrightnessManager::~BrightnessManager() = default;
 
 void BrightnessManager::toggleBrightness()
 {
-    if (!m_backend)
+    if (!m_backend) {
         return;
+    }
 
     m_backend->toggleBrightness();
 }
