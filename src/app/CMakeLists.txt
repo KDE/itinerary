@@ -77,7 +77,6 @@ target_sources(itinerary PRIVATE
     util.cpp
     weatherforecastmodel.cpp
     weatherinformation.cpp
-    whatsnewcontroller.cpp
 )
 
 ecm_add_qml_module(itinerary GENERATE_PLUGIN_SOURCE
@@ -225,7 +224,6 @@ ecm_add_qml_module(itinerary GENERATE_PLUGIN_SOURCE
         WeatherForecastDelegate.qml
         WeatherForecastPage.qml
         WelcomePage.qml
-        WhatsNewDialog.qml
 
         colorutil.js
 

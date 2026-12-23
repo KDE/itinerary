@@ -86,13 +86,6 @@ Kirigami.ApplicationWindow {
                 onTriggered: Qt.openUrlExternally("https://community.kde.org/KDE_PIM/KDE_Itinerary")
             },
             Kirigami.Action {
-                text: i18n("What's new")
-                icon.name: "view-pim-news-symbolic"
-                icon.color: whatsNewDialog.hasNewReleases ? Kirigami.Theme.positiveTextColor : Kirigami.Theme.textColor
-                onTriggered: whatsNewDialog.open()
-                visible: whatsNewDialog.hasReleases
-            },
-            Kirigami.Action {
                 id: aboutAction
                 text: i18n("About")
                 icon.name: "help-about-symbolic"
@@ -216,10 +209,6 @@ Kirigami.ApplicationWindow {
         if (Settings.performCurrencyConversion) {
             UnitConversion.syncCurrencyConversionTable();
         }
-    }
-
-    WhatsNewDialog {
-        id: whatsNewDialog
     }
 
     // "singleton" QtLocation plugins
