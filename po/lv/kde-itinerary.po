@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: itinerary\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 01:00+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -3939,7 +3939,7 @@ msgstr "Matrix integrācija"
 #: app/SettingsPage.qml:275 app/SettingsPage.qml:366
 #, kde-format
 msgid "Logged in as %1"
-msgstr "Pieteicies kā %1"
+msgstr "Pierakstījies kā %1"
 
 #: app/SettingsPage.qml:280
 #, kde-format
@@ -3978,7 +3978,7 @@ msgstr "Mājas servera URL"
 #, kde-format
 msgctxt "@action:button"
 msgid "Login with OIDC"
-msgstr "Pieteikties ar OIDC"
+msgstr "Pierakstīties ar OIDC"
 
 #: app/SettingsPage.qml:339 app/SettingsPage.qml:370
 #, kde-format
@@ -3988,7 +3988,7 @@ msgstr "Izrakstīties"
 #: app/SettingsPage.qml:339 app/SettingsPage.qml:370
 #, kde-format
 msgid "Log in"
-msgstr "Pieteikties"
+msgstr "Pierakstīties"
 
 #: app/SettingsPage.qml:346
 #, kde-format
@@ -5004,7 +5004,7 @@ msgstr "Sinhronizē…"
 #: matrix/matrixmanager.cpp:57
 #, kde-format
 msgid "This server does not support logging in using a password"
-msgstr "Šis serveris neatbalsta pieteikšanos ar paroli"
+msgstr "Šis serveris neatbalsta pierakstīšanos ar paroli"
 
 #: matrix/matrixmanager.cpp:105
 #, kde-format
@@ -5014,7 +5014,7 @@ msgstr "Izrakstījies"
 #: matrix/matrixmanager.cpp:173
 #, kde-format
 msgid "Logging in…"
-msgstr "Piesakās…"
+msgstr "Pierakstās…"
 
 #: metadataextractor/itineraryextractor.cpp:118
 #, kde-format
