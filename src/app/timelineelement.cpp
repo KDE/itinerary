@@ -149,8 +149,7 @@ bool TimelineElement::isReservation() const
         return false;
     }
 
-    Q_UNREACHABLE();
-    return false;
+    Q_UNREACHABLE_RETURN(false);
 }
 
 QString TimelineElement::batchId() const
