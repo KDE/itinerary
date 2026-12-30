@@ -72,7 +72,7 @@ DetailsPage {
                         Layout.fillWidth: true
 
                         active: true
-                        asynchronous: true
+                        asynchronous: false
                         sourceComponent: root.ticketView
                         visible: status == Loader.Ready
                     }
