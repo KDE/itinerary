@@ -63,22 +63,27 @@ class StatisticsModel : public QObject
 
     Q_PROPERTY(StatisticsItem flightCount READ flightCount NOTIFY changed)
     Q_PROPERTY(StatisticsItem flightDistance READ flightDistance NOTIFY changed)
+    Q_PROPERTY(StatisticsItem flightDuration READ flightDuration NOTIFY changed)
     Q_PROPERTY(StatisticsItem flightCO2 READ flightCO2 NOTIFY changed)
 
     Q_PROPERTY(StatisticsItem trainCount READ trainCount NOTIFY changed)
     Q_PROPERTY(StatisticsItem trainDistance READ trainDistance NOTIFY changed)
+    Q_PROPERTY(StatisticsItem trainDuration READ trainDuration NOTIFY changed)
     Q_PROPERTY(StatisticsItem trainCO2 READ trainCO2 NOTIFY changed)
 
     Q_PROPERTY(StatisticsItem busCount READ busCount NOTIFY changed)
     Q_PROPERTY(StatisticsItem busDistance READ busDistance NOTIFY changed)
+    Q_PROPERTY(StatisticsItem busDuration READ busDuration NOTIFY changed)
     Q_PROPERTY(StatisticsItem busCO2 READ busCO2 NOTIFY changed)
 
     Q_PROPERTY(StatisticsItem carCount READ carCount NOTIFY changed)
     Q_PROPERTY(StatisticsItem carDistance READ carDistance NOTIFY changed)
+    Q_PROPERTY(StatisticsItem carDuration READ carDuration NOTIFY changed)
     Q_PROPERTY(StatisticsItem carCO2 READ carCO2 NOTIFY changed)
 
     Q_PROPERTY(StatisticsItem boatCount READ boatCount NOTIFY changed)
     Q_PROPERTY(StatisticsItem boatDistance READ boatDistance NOTIFY changed)
+    Q_PROPERTY(StatisticsItem boatDuration READ boatDuration NOTIFY changed)
     Q_PROPERTY(StatisticsItem boatCO2 READ boatCO2 NOTIFY changed)
 
     Q_PROPERTY(ReservationManager *reservationManager MEMBER m_resMgr WRITE setReservationManager NOTIFY setupChanged)
@@ -104,22 +109,27 @@ public:
 
     [[nodiscard]] StatisticsItem flightCount() const;
     [[nodiscard]] StatisticsItem flightDistance() const;
+    [[nodiscard]] StatisticsItem flightDuration() const;
     [[nodiscard]] StatisticsItem flightCO2() const;
 
     [[nodiscard]] StatisticsItem trainCount() const;
     [[nodiscard]] StatisticsItem trainDistance() const;
+    [[nodiscard]] StatisticsItem trainDuration() const;
     [[nodiscard]] StatisticsItem trainCO2() const;
 
     [[nodiscard]] StatisticsItem busCount() const;
     [[nodiscard]] StatisticsItem busDistance() const;
+    [[nodiscard]] StatisticsItem busDuration() const;
     [[nodiscard]] StatisticsItem busCO2() const;
 
     [[nodiscard]] StatisticsItem carCount() const;
     [[nodiscard]] StatisticsItem carDistance() const;
+    [[nodiscard]] StatisticsItem carDuration() const;
     [[nodiscard]] StatisticsItem carCO2() const;
 
     [[nodiscard]] StatisticsItem boatCount() const;
     [[nodiscard]] StatisticsItem boatDistance() const;
+    [[nodiscard]] StatisticsItem boatDuration() const;
     [[nodiscard]] StatisticsItem boatCO2() const;
 
     /** Computes the estimated CO2 emission for @p res. */
@@ -143,7 +153,7 @@ private:
     QDate m_end;
 
     enum AggregateType { Total, Flight, Train, Bus, Car, Boat, AGGREGATE_TYPE_COUNT };
-    enum StatType { TripCount, Distance, CO2, STAT_TYPE_COUNT };
+    enum StatType { TripCount, Distance, Duration, CO2, STAT_TYPE_COUNT };
 
     [[nodiscard]] static AggregateType typeForReservation(const QVariant &res);
     [[nodiscard]] static double co2emission(AggregateType type, double distance);
@@ -152,6 +162,7 @@ private:
     void computeNextTripGroup();
 
     [[nodiscard]] QString formatDistance(int dist) const;
+    [[nodiscard]] QString formatDuration(int secs) const;
     [[nodiscard]] StatisticsItem::Trend trend(int current, int prev) const;
     [[nodiscard]] StatisticsItem::Trend trend(AggregateType type, StatType stat) const;
 

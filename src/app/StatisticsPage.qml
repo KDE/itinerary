@@ -108,6 +108,7 @@ FormCard.FormCardPage {
 
         StatisticsDelegate { statItem: model.flightCount }
         StatisticsDelegate { statItem: model.flightDistance }
+        StatisticsDelegate { statItem: model.flightDuration }
         StatisticsDelegate { statItem: model.flightCO2 }
     }
 
@@ -121,6 +122,7 @@ FormCard.FormCardPage {
 
         StatisticsDelegate { statItem: model.trainCount }
         StatisticsDelegate { statItem: model.trainDistance }
+        StatisticsDelegate { statItem: model.trainDuration }
         StatisticsDelegate { statItem: model.trainCO2 }
     }
 
@@ -134,6 +136,7 @@ FormCard.FormCardPage {
 
         StatisticsDelegate { statItem: model.busCount }
         StatisticsDelegate { statItem: model.busDistance }
+        StatisticsDelegate { statItem: model.busDuration }
         StatisticsDelegate { statItem: model.busCO2 }
     }
 
@@ -147,6 +150,7 @@ FormCard.FormCardPage {
 
         StatisticsDelegate { statItem: model.boatCount }
         StatisticsDelegate { statItem: model.boatDistance }
+        StatisticsDelegate { statItem: model.boatDuration }
         StatisticsDelegate { statItem: model.boatCO2 }
     }
 
@@ -160,6 +164,7 @@ FormCard.FormCardPage {
 
         StatisticsDelegate { statItem: model.carCount }
         StatisticsDelegate { statItem: model.carDistance }
+        StatisticsDelegate { statItem: model.carDuration }
         StatisticsDelegate { statItem: model.carCO2 }
     }
 }

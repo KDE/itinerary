@@ -117,6 +117,10 @@ private Q_SLOTS:
         QCOMPARE(item.m_value, QLatin1StringView("323 km"));
         QCOMPARE(item.m_trend, StatisticsItem::TrendUnknown);
         QCOMPARE(item.m_hasData, true);
+        item = stats.trainDuration();
+        QCOMPARE(item.m_value, QLatin1StringView("6 hr 18 min"));
+        QCOMPARE(item.m_trend, StatisticsItem::TrendUnknown);
+        QCOMPARE(item.m_hasData, true);
         item = stats.trainCO2();
         QCOMPARE(item.m_value, QLatin1StringView("4.5 kg"));
         QCOMPARE(item.m_trend, StatisticsItem::TrendUnknown);
@@ -156,6 +160,10 @@ private Q_SLOTS:
         QCOMPARE(item.m_value, QLatin1StringView("1,319 km"));
         QCOMPARE(item.m_trend, StatisticsItem::TrendDown);
         QCOMPARE(item.m_hasData, true);
+        item = stats.flightDuration();
+        QCOMPARE(item.m_value, QLatin1StringView("2 hr 55 min"));
+        QCOMPARE(item.m_trend, StatisticsItem::TrendDown);
+        QCOMPARE(item.m_hasData, true);
         item = stats.flightCO2();
         QCOMPARE(item.m_value, QLatin1StringView("376 kg"));
         QCOMPARE(item.m_trend, StatisticsItem::TrendDown);
@@ -167,6 +175,10 @@ private Q_SLOTS:
         QCOMPARE(item.m_hasData, true);
         item = stats.trainDistance();
         QCOMPARE(item.m_value, QLatin1StringView("323 km"));
+        QCOMPARE(item.m_trend, StatisticsItem::TrendUp);
+        QCOMPARE(item.m_hasData, true);
+        item = stats.trainDuration();
+        QCOMPARE(item.m_value, QLatin1StringView("6 hr 18 min"));
         QCOMPARE(item.m_trend, StatisticsItem::TrendUp);
         QCOMPARE(item.m_hasData, true);
         item = stats.trainCO2();

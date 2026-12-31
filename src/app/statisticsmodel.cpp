@@ -121,7 +121,7 @@ StatisticsItem StatisticsModel::totalCO2() const
 StatisticsItem StatisticsModel::visitedCountries() const
 {
     QStringList l;
-    l.reserve(m_countries.size());
+    l.reserve(static_cast<qsizetype>(m_countries.size()));
     std::ranges::transform(m_countries, std::back_inserter(l), [](const auto &iso) {
         return iso;
     });
@@ -141,6 +141,11 @@ StatisticsItem StatisticsModel::flightDistance() const
     return StatisticsItem(i18n("Distance"), formatDistance(m_statData[Flight][Distance]), trend(Flight, Distance), m_hasData[Flight]);
 }
 
+StatisticsItem StatisticsModel::flightDuration() const
+{
+    return StatisticsItem(i18n("Duration"), formatDuration(m_statData[Flight][Duration]), trend(Flight, Duration), m_hasData[Flight]);
+}
+
 StatisticsItem StatisticsModel::flightCO2() const
 {
     return StatisticsItem(i18n("CO₂"), Localizer::formatWeight(m_statData[Flight][CO2]), trend(Flight, CO2), m_hasData[Flight]);
@@ -154,6 +159,11 @@ StatisticsItem StatisticsModel::trainCount() const
 StatisticsItem StatisticsModel::trainDistance() const
 {
     return StatisticsItem(i18n("Distance"), formatDistance(m_statData[Train][Distance]), trend(Train, Distance), m_hasData[Train]);
+}
+
+StatisticsItem StatisticsModel::trainDuration() const
+{
+    return StatisticsItem(i18n("Duration"), formatDuration(m_statData[Train][Duration]), trend(Train, Duration), m_hasData[Train]);
 }
 
 StatisticsItem StatisticsModel::trainCO2() const
@@ -171,6 +181,11 @@ StatisticsItem StatisticsModel::busDistance() const
     return StatisticsItem(i18n("Distance"), formatDistance(m_statData[Bus][Distance]), trend(Bus, Distance), m_hasData[Bus]);
 }
 
+StatisticsItem StatisticsModel::busDuration() const
+{
+    return StatisticsItem(i18n("Duration"), formatDuration(m_statData[Bus][Duration]), trend(Bus, Duration), m_hasData[Bus]);
+}
+
 StatisticsItem StatisticsModel::busCO2() const
 {
     return StatisticsItem(i18n("CO₂"), Localizer::formatWeight(m_statData[Bus][CO2]), trend(Bus, CO2), m_hasData[Bus]);
@@ -186,6 +201,11 @@ StatisticsItem StatisticsModel::carDistance() const
     return StatisticsItem(i18n("Distance"), formatDistance(m_statData[Car][Distance]), trend(Car, Distance), m_hasData[Car]);
 }
 
+StatisticsItem StatisticsModel::carDuration() const
+{
+    return StatisticsItem(i18n("Duration"), formatDuration(m_statData[Car][Duration]), trend(Car, Duration), m_hasData[Car]);
+}
+
 StatisticsItem StatisticsModel::carCO2() const
 {
     return StatisticsItem(i18n("CO₂"), Localizer::formatWeight(m_statData[Car][CO2]), trend(Car, CO2), m_hasData[Car]);
@@ -199,6 +219,11 @@ StatisticsItem StatisticsModel::boatCount() const
 StatisticsItem StatisticsModel::boatDistance() const
 {
     return StatisticsItem(i18n("Distance"), formatDistance(m_statData[Boat][Distance]), trend(Boat, Distance), m_hasData[Boat]);
+}
+
+StatisticsItem StatisticsModel::boatDuration() const
+{
+    return StatisticsItem(i18n("Duration"), formatDuration(m_statData[Boat][Duration]), trend(Boat, Duration), m_hasData[Boat]);
 }
 
 StatisticsItem StatisticsModel::boatCO2() const
@@ -247,16 +272,21 @@ void StatisticsModel::computeStats(const QString &resId, const QVariant &res, in
 {
     const auto type = typeForReservation(res);
     double dist = LocationHelper::distance(res);
+    const auto startDt = KItinerary::SortUtil::startDateTime(res);
+    const auto endDt = KItinerary::SortUtil::endDateTime(res);
+    int dur = startDt.isValid() && endDt.isValid() ? (int)startDt.secsTo(endDt) : 0;
     double co2 = co2emission(type, dist / 1000.0);
 
     // live data is more accurate when present
     if (const auto jny = m_transferMgr->liveDataManager()->journey(resId); jny.mode() != KPublicTransport::JourneySection::Invalid) {
         dist = std::max<double>(dist, jny.distance()); // we cannot possibly get shorter than the direct distance
+        dur = std::max(dur, jny.duration());
         co2 = jny.co2Emission();
     }
 
     statData[type][TripCount]++;
     statData[type][Distance] += (int)std::round(dist);
+    statData[type][Duration] += dur;
     statData[type][CO2] += (int)std::round(co2);
 
     statData[Total][TripCount]++;
@@ -321,6 +351,7 @@ void StatisticsModel::computeStats(const KPublicTransport::Journey &journey, int
 
         statData[type][TripCount]++;
         statData[type][Distance] += jny.distance();
+        statData[type][Duration] += jny.duration();
         statData[type][CO2] += jny.co2Emission();
 
         statData[Total][TripCount]++;
@@ -442,6 +473,11 @@ bool StatisticsModel::isRelevantTripGroup(const TripGroup &tg) const
 QString StatisticsModel::formatDistance(int dist) const
 {
     return m_formatter.formatDistance(dist, m_distanceFormat);
+}
+
+QString StatisticsModel::formatDuration(int secs) const
+{
+    return m_formatter.formatDuration(std::chrono::milliseconds(std::chrono::seconds(secs)).count(), KFormat::AbbreviatedDuration);
 }
 
 StatisticsItem::Trend StatisticsModel::trend(int current, int prev) const
