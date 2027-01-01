@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: itinerary\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 01:00+0000\n"
+"POT-Creation-Date: 2027-01-01 01:03+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -3988,8 +3988,8 @@ msgid "Trips"
 msgstr ""
 
 #: app/statisticsmodel.cpp:108 app/statisticsmodel.cpp:141
-#: app/statisticsmodel.cpp:156 app/statisticsmodel.cpp:171
-#: app/statisticsmodel.cpp:186 app/statisticsmodel.cpp:201
+#: app/statisticsmodel.cpp:161 app/statisticsmodel.cpp:181
+#: app/statisticsmodel.cpp:201 app/statisticsmodel.cpp:221
 #: app/TripGroupPage.qml:624
 #, kde-format
 msgid "Distance"
@@ -4000,9 +4000,9 @@ msgstr "ئارىلىق"
 msgid "Hotel nights"
 msgstr ""
 
-#: app/statisticsmodel.cpp:118 app/statisticsmodel.cpp:146
-#: app/statisticsmodel.cpp:161 app/statisticsmodel.cpp:176
-#: app/statisticsmodel.cpp:191 app/statisticsmodel.cpp:206
+#: app/statisticsmodel.cpp:118 app/statisticsmodel.cpp:151
+#: app/statisticsmodel.cpp:171 app/statisticsmodel.cpp:191
+#: app/statisticsmodel.cpp:211 app/statisticsmodel.cpp:231
 #: app/TripGroupPage.qml:630
 #, kde-format
 msgid "CO₂"
@@ -4018,22 +4018,30 @@ msgstr ""
 msgid "Flights"
 msgstr ""
 
-#: app/statisticsmodel.cpp:151
+#: app/statisticsmodel.cpp:146 app/statisticsmodel.cpp:166
+#: app/statisticsmodel.cpp:186 app/statisticsmodel.cpp:206
+#: app/statisticsmodel.cpp:226
+#, fuzzy, kde-format
+#| msgid "Information"
+msgid "Duration"
+msgstr "ئۇچۇر"
+
+#: app/statisticsmodel.cpp:156
 #, kde-format
 msgid "Train rides"
 msgstr ""
 
-#: app/statisticsmodel.cpp:166
+#: app/statisticsmodel.cpp:176
 #, kde-format
 msgid "Bus rides"
 msgstr ""
 
-#: app/statisticsmodel.cpp:181
+#: app/statisticsmodel.cpp:196
 #, kde-format
 msgid "Car rides"
 msgstr ""
 
-#: app/statisticsmodel.cpp:196
+#: app/statisticsmodel.cpp:216
 #, kde-format
 msgid "Boat trips"
 msgstr ""
@@ -4054,22 +4062,22 @@ msgctxt "@info:placeholder no visited country"
 msgid "None"
 msgstr "يوق"
 
-#: app/StatisticsPage.qml:115 app/TrainEditor.qml:130
+#: app/StatisticsPage.qml:116 app/TrainEditor.qml:130
 #, kde-format
 msgid "Train"
 msgstr ""
 
-#: app/StatisticsPage.qml:128
+#: app/StatisticsPage.qml:130
 #, kde-format
 msgid "Bus"
 msgstr "باش لىنىيە"
 
-#: app/StatisticsPage.qml:141
+#: app/StatisticsPage.qml:144
 #, kde-format
 msgid "Boat"
 msgstr ""
 
-#: app/StatisticsPage.qml:154
+#: app/StatisticsPage.qml:158
 #, kde-format
 msgid "Car"
 msgstr "ماشىنا"
