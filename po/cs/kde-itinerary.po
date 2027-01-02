@@ -4094,11 +4094,9 @@ msgstr "Lety"
 #: app/statisticsmodel.cpp:146 app/statisticsmodel.cpp:166
 #: app/statisticsmodel.cpp:186 app/statisticsmodel.cpp:206
 #: app/statisticsmodel.cpp:226
-#, fuzzy, kde-format
-#| msgctxt "bus station"
-#| msgid "Station"
+#, kde-format
 msgid "Duration"
-msgstr "Stanice"
+msgstr "Trvání"
 
 #: app/statisticsmodel.cpp:156
 #, kde-format

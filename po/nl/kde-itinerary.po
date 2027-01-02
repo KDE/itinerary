@@ -1,26 +1,26 @@
 # Copyright (C) 2023 This file is copyright:
 # This file is distributed under the same license as the itinerary package.
 #
-# SPDX-FileCopyrightText: 2019-2026 Freek de Kruijf <freekdekruijf@kde.nl>
+# SPDX-FileCopyrightText: 2019-2027 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: itinerary\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 01:03+0000\n"
-"PO-Revision-Date: 2026-11-28 14:42+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2027-01-01 23:18+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Freek de Kruijf - t/m 2026"
+msgstr "Freek de Kruijf - t/m 2027"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -4106,11 +4106,9 @@ msgstr "Vluchten"
 #: app/statisticsmodel.cpp:146 app/statisticsmodel.cpp:166
 #: app/statisticsmodel.cpp:186 app/statisticsmodel.cpp:206
 #: app/statisticsmodel.cpp:226
-#, fuzzy, kde-format
-#| msgctxt "bus station"
-#| msgid "Station"
+#, kde-format
 msgid "Duration"
-msgstr "Station"
+msgstr "Tijdsduur"
 
 #: app/statisticsmodel.cpp:156
 #, kde-format

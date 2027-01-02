@@ -1,15 +1,15 @@
 # Spanish translations for kde-itinerary.po package.
-# Copyright (C) 2019-2026 This file is copyright:
+# Copyright (C) 2019-2027 This file is copyright:
 # This file is distributed under the same license as the itinerary package.
 # Automatically generated, 2019.
 #
-# SPDX-FileCopyrightText: 2019-2026 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2019-2027 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kde-itinerary\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 01:03+0000\n"
-"PO-Revision-Date: 2026-11-29 02:00+0100\n"
+"PO-Revision-Date: 2027-01-01 23:59+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -4114,11 +4114,9 @@ msgstr "Vuelos"
 #: app/statisticsmodel.cpp:146 app/statisticsmodel.cpp:166
 #: app/statisticsmodel.cpp:186 app/statisticsmodel.cpp:206
 #: app/statisticsmodel.cpp:226
-#, fuzzy, kde-format
-#| msgctxt "bus station"
-#| msgid "Station"
+#, kde-format
 msgid "Duration"
-msgstr "Estación"
+msgstr "Duración"
 
 #: app/statisticsmodel.cpp:156
 #, kde-format
@@ -5061,9 +5059,3 @@ msgstr "Iniciando sesión…"
 msgctxt "Airline Flightnumber from Airport to Airport on Date"
 msgid "%1%2 from %3 to %4 on %5"
 msgstr "%1%2 de %3 a %4 el %5"
-
-#~ msgid "What's new"
-#~ msgstr "Novedades"
-
-#~ msgid "Show older changes…"
-#~ msgstr "Mostrar los cambios anteriores…"

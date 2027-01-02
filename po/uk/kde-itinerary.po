@@ -3,13 +3,13 @@
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kde-itinerary\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 01:03+0000\n"
-"PO-Revision-Date: 2026-11-28 12:51+0200\n"
+"PO-Revision-Date: 2027-01-01 08:39+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -4121,11 +4121,9 @@ msgstr "Політ"
 #: app/statisticsmodel.cpp:146 app/statisticsmodel.cpp:166
 #: app/statisticsmodel.cpp:186 app/statisticsmodel.cpp:206
 #: app/statisticsmodel.cpp:226
-#, fuzzy, kde-format
-#| msgctxt "bus station"
-#| msgid "Station"
+#, kde-format
 msgid "Duration"
-msgstr "Станція"
+msgstr "Тривалість"
 
 #: app/statisticsmodel.cpp:156
 #, kde-format
